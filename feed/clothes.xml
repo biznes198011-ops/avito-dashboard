@@ -221,19 +221,18 @@
     <Id>spb-008</Id>
     <Category>Одежда, обувь, аксессуары</Category>
     <GoodsType>Мужская одежда</GoodsType>
-    <GoodsSubType>Зимние куртки и пуховики</GoodsSubType>
-    <Apparel>Верхняя одежда</Apparel>
-    <ApparelType>Зимние куртки и пуховики</ApparelType>
+    <GoodsSubType>Толстовка</GoodsSubType>
+    <Apparel>Кофты и футболки</Apparel>
     <AdType>Товар приобретен на продажу</AdType>
     <Size>54 (XL)</Size>
     <Color>Чёрный</Color>
     <Brand>Без бренда</Brand>
     <Condition>Новое с биркой</Condition>
-    <Season>Зима</Season>
+    <Season>Демисезон</Season>
     <Availability>В наличии</Availability>
     <Delivery>Курьер</Delivery>
     <Price>5330</Price>
-    <Title>Куртка мужская зимняя спортивная, черная, 46-54</Title>
+    <Title>Худи мужское зимнее на молнии, чёрное, 46-54</Title>
     <Description><![CDATA[Куртка мужская зимняя — новая, с фабрики.
 Размеры: 46-54. Цвет: чёрная.
 
