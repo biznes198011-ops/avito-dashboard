@@ -8,7 +8,7 @@
     <Apparel>Верхняя одежда</Apparel>
     <ApparelType>Зимние куртки и пуховики</ApparelType>
     <AdType>Товар приобретен на продажу</AdType>
-    <Size>54 (XL)</Size>
+    <Size>50 (M)</Size>
     <Color>Чёрный</Color>
     <Brand>Без бренда</Brand>
     <Condition>Новое с биркой</Condition>
@@ -42,8 +42,8 @@
     <Apparel>Верхняя одежда</Apparel>
     <ApparelType>Зимние куртки и пуховики</ApparelType>
     <AdType>Товар приобретен на продажу</AdType>
-    <Size>54 (XL)</Size>
-    <Color>Чёрный</Color>
+    <Size>50 (M)</Size>
+    <Color>Голубой</Color>
     <Brand>Без бренда</Brand>
     <Condition>Новое с биркой</Condition>
     <Season>Зима</Season>
@@ -76,8 +76,8 @@
     <Apparel>Верхняя одежда</Apparel>
     <ApparelType>Жилеты</ApparelType>
     <AdType>Товар приобретен на продажу</AdType>
-    <Size>54 (XL)</Size>
-    <Color>Чёрный</Color>
+    <Size>50 (M)</Size>
+    <Color>Серый</Color>
     <Brand>Без бренда</Brand>
     <Condition>Новое с биркой</Condition>
     <Season>Демисезон</Season>
@@ -110,7 +110,7 @@
     <Apparel>Верхняя одежда</Apparel>
     <ApparelType>Зимние куртки и пуховики</ApparelType>
     <AdType>Товар приобретен на продажу</AdType>
-    <Size>54 (XL)</Size>
+    <Size>50 (M)</Size>
     <Color>Чёрный</Color>
     <Brand>Без бренда</Brand>
     <Condition>Новое с биркой</Condition>
@@ -144,7 +144,7 @@
     <Apparel>Верхняя одежда</Apparel>
     <ApparelType>Зимние куртки и пуховики</ApparelType>
     <AdType>Товар приобретен на продажу</AdType>
-    <Size>54 (XL)</Size>
+    <Size>50 (M)</Size>
     <Color>Чёрный</Color>
     <Brand>Без бренда</Brand>
     <Condition>Новое с биркой</Condition>
@@ -153,7 +153,7 @@
     <Quantity>5</Quantity>
     <Delivery>Курьер</Delivery>
     <Price>5330</Price>
-    <Title>Куртка мужская зимняя с воротником-стойкой, черная, 46-54</Title>
+    <Title>Куртка мужская зимняя, стойка, чёрная, 46-54</Title>
     <Description><![CDATA[Куртка мужская зимняя — новая, с фабрики.
 Размеры: 46-54. Цвет: чёрная.
 
@@ -178,8 +178,8 @@
     <Apparel>Верхняя одежда</Apparel>
     <ApparelType>Зимние куртки и пуховики</ApparelType>
     <AdType>Товар приобретен на продажу</AdType>
-    <Size>54 (XL)</Size>
-    <Color>Чёрный</Color>
+    <Size>50 (M)</Size>
+    <Color>Синий</Color>
     <Brand>Без бренда</Brand>
     <Condition>Новое с биркой</Condition>
     <Season>Зима</Season>
@@ -212,8 +212,8 @@
     <Apparel>Верхняя одежда</Apparel>
     <ApparelType>Зимние куртки и пуховики</ApparelType>
     <AdType>Товар приобретен на продажу</AdType>
-    <Size>54 (XL)</Size>
-    <Color>Чёрный</Color>
+    <Size>50 (M)</Size>
+    <Color>Серый</Color>
     <Brand>Без бренда</Brand>
     <Condition>Новое с биркой</Condition>
     <Season>Зима</Season>
@@ -245,7 +245,7 @@
     <GoodsSubType>Толстовка</GoodsSubType>
     <Apparel>Кофты и футболки</Apparel>
     <AdType>Товар приобретен на продажу</AdType>
-    <Size>54 (XL)</Size>
+    <Size>50 (M)</Size>
     <Color>Чёрный</Color>
     <Brand>Без бренда</Brand>
     <Condition>Новое с биркой</Condition>
@@ -279,7 +279,7 @@
     <Apparel>Верхняя одежда</Apparel>
     <ApparelType>Зимние куртки и пуховики</ApparelType>
     <AdType>Товар приобретен на продажу</AdType>
-    <Size>54 (XL)</Size>
+    <Size>50 (M)</Size>
     <Color>Чёрный</Color>
     <Brand>Без бренда</Brand>
     <Condition>Новое с биркой</Condition>
@@ -313,7 +313,7 @@
     <Apparel>Верхняя одежда</Apparel>
     <ApparelType>Зимние куртки и пуховики</ApparelType>
     <AdType>Товар приобретен на продажу</AdType>
-    <Size>54 (XL)</Size>
+    <Size>50 (M)</Size>
     <Color>Чёрный</Color>
     <Brand>Без бренда</Brand>
     <Condition>Новое с биркой</Condition>
@@ -322,7 +322,7 @@
     <Quantity>5</Quantity>
     <Delivery>Курьер</Delivery>
     <Price>5330</Price>
-    <Title>Куртка мужская зимняя стеганая с капюшоном, черная, 46-54</Title>
+    <Title>Куртка мужская зимняя стеганая, чёрная, 46-54</Title>
     <Description><![CDATA[Куртка мужская зимняя — новая, с фабрики.
 Размеры: 46-54. Цвет: чёрная.
 
@@ -347,7 +347,7 @@
     <Apparel>Верхняя одежда</Apparel>
     <ApparelType>Зимние куртки и пуховики</ApparelType>
     <AdType>Товар приобретен на продажу</AdType>
-    <Size>54 (XL)</Size>
+    <Size>50 (M)</Size>
     <Color>Чёрный</Color>
     <Brand>Без бренда</Brand>
     <Condition>Новое с биркой</Condition>
@@ -381,7 +381,7 @@
     <Apparel>Верхняя одежда</Apparel>
     <ApparelType>Зимние куртки и пуховики</ApparelType>
     <AdType>Товар приобретен на продажу</AdType>
-    <Size>54 (XL)</Size>
+    <Size>50 (M)</Size>
     <Color>Зелёный</Color>
     <Brand>Без бренда</Brand>
     <Condition>Новое с биркой</Condition>
@@ -415,7 +415,7 @@
     <Apparel>Верхняя одежда</Apparel>
     <ApparelType>Зимние куртки и пуховики</ApparelType>
     <AdType>Товар приобретен на продажу</AdType>
-    <Size>54 (XL)</Size>
+    <Size>50 (M)</Size>
     <Color>Чёрный</Color>
     <Brand>Без бренда</Brand>
     <Condition>Новое с биркой</Condition>
@@ -449,7 +449,7 @@
     <Apparel>Верхняя одежда</Apparel>
     <ApparelType>Зимние куртки и пуховики</ApparelType>
     <AdType>Товар приобретен на продажу</AdType>
-    <Size>54 (XL)</Size>
+    <Size>50 (M)</Size>
     <Color>Чёрный</Color>
     <Brand>Без бренда</Brand>
     <Condition>Новое с биркой</Condition>
@@ -483,7 +483,7 @@
     <Apparel>Верхняя одежда</Apparel>
     <ApparelType>Демисезонные куртки</ApparelType>
     <AdType>Товар приобретен на продажу</AdType>
-    <Size>54 (XL)</Size>
+    <Size>50 (M)</Size>
     <Color>Голубой</Color>
     <Brand>Без бренда</Brand>
     <Condition>Новое с биркой</Condition>
@@ -516,7 +516,7 @@
     <GoodsSubType>Толстовка</GoodsSubType>
     <Apparel>Кофты и футболки</Apparel>
     <AdType>Товар приобретен на продажу</AdType>
-    <Size>54 (XL)</Size>
+    <Size>50 (M)</Size>
     <Color>Синий</Color>
     <Brand>Без бренда</Brand>
     <Condition>Новое с биркой</Condition>
@@ -549,7 +549,7 @@
     <GoodsSubType>Костюмы</GoodsSubType>
     <Apparel>Спортивные костюмы</Apparel>
     <AdType>Товар приобретен на продажу</AdType>
-    <Size>54 (XL)</Size>
+    <Size>50 (M)</Size>
     <Color>Чёрный</Color>
     <Brand>Без бренда</Brand>
     <Condition>Новое с биркой</Condition>
@@ -582,7 +582,7 @@
     <GoodsSubType>Брюки</GoodsSubType>
     <Apparel>Брюки</Apparel>
     <AdType>Товар приобретен на продажу</AdType>
-    <Size>54 (XL)</Size>
+    <Size>50 (M)</Size>
     <Color>Бежевый</Color>
     <Brand>Без бренда</Brand>
     <Condition>Новое с биркой</Condition>
@@ -615,7 +615,7 @@
     <GoodsSubType>Брюки</GoodsSubType>
     <Apparel>Брюки</Apparel>
     <AdType>Товар приобретен на продажу</AdType>
-    <Size>54 (XL)</Size>
+    <Size>50 (M)</Size>
     <Color>Серый</Color>
     <Brand>Без бренда</Brand>
     <Condition>Новое с биркой</Condition>
