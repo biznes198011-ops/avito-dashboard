@@ -10065,69 +10065,6 @@
     <Images><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/kor-c147743/01.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/kor-c147743/02.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/kor-c147743/03.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/kor-c147743/04.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/kor-c147743/05.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/kor-c147743/06.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/kor-c147743/07.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/kor-c147743/08.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/kor-c147743/09.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/kor-c147743/10.jpg"/></Images>
   </Ad>
   <Ad>
-    <Id>probe2-fut</Id>
-    <Category>Одежда, обувь, аксессуары</Category>
-    <GoodsType>Мужская одежда</GoodsType>
-    <GoodsSubType>Футболка</GoodsSubType>
-    <Apparel>Кофты и футболки</Apparel>
-    <AdType>Товар приобретен на продажу</AdType>
-    <Size>50 (L)</Size>
-    <Color>Чёрный</Color>
-    <Brand>Без бренда</Brand>
-    <Condition>Новое с биркой</Condition>
-    <Season>Лето</Season>
-    <Availability>В наличии</Availability>
-    <Quantity>5</Quantity>
-    <Delivery>Курьер</Delivery>
-    <Price>1990</Price>
-    <Title>Футболка мужская проверка</Title>
-    <Description><![CDATA[Проверка параметров категории. Новое изделие с биркой, размер 48-52. Отправка Авито Доставкой по России. Самовывоз в Балашихе. Проверка параметров категории. Новое изделие с биркой, размер 48-52. Отправка Авито Доставкой по России. Самовывоз в Балашихе. Проверка параметров категории. Новое изделие с биркой, размер 48-52. Отправка Авито Доставкой по России. Самовывоз в Балашихе. ]]></Description>
-    <Address>Московская обл., Балашиха</Address>
-    <Images><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/spb-001/01.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/spb-001/02.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/spb-001/03.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/spb-001/04.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/spb-001/05.jpg"/></Images>
-  </Ad>
-  <Ad>
-    <Id>probe2-kos</Id>
-    <Category>Одежда, обувь, аксессуары</Category>
-    <GoodsType>Мужская одежда</GoodsType>
-    <GoodsSubType>Костюм</GoodsSubType>
-    <Apparel>Пиджаки и костюмы</Apparel>
-    <AdType>Товар приобретен на продажу</AdType>
-    <Size>50 (L)</Size>
-    <Color>Чёрный</Color>
-    <Brand>Без бренда</Brand>
-    <Condition>Новое с биркой</Condition>
-    <Season>Демисезон</Season>
-    <Availability>В наличии</Availability>
-    <Quantity>5</Quantity>
-    <Delivery>Курьер</Delivery>
-    <Price>1990</Price>
-    <Title>Костюм мужской проверка</Title>
-    <Description><![CDATA[Проверка параметров категории. Новое изделие с биркой, размер 48-52. Отправка Авито Доставкой по России. Самовывоз в Балашихе. Проверка параметров категории. Новое изделие с биркой, размер 48-52. Отправка Авито Доставкой по России. Самовывоз в Балашихе. Проверка параметров категории. Новое изделие с биркой, размер 48-52. Отправка Авито Доставкой по России. Самовывоз в Балашихе. ]]></Description>
-    <Address>Московская обл., Балашиха</Address>
-    <Images><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/spb-001/01.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/spb-001/02.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/spb-001/03.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/spb-001/04.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/spb-001/05.jpg"/></Images>
-  </Ad>
-  <Ad>
-    <Id>probe2-rub</Id>
-    <Category>Одежда, обувь, аксессуары</Category>
-    <GoodsType>Мужская одежда</GoodsType>
-    <GoodsSubType>Рубашка</GoodsSubType>
-    <Apparel>Рубашки</Apparel>
-    <AdType>Товар приобретен на продажу</AdType>
-    <Size>50 (L)</Size>
-    <Color>Чёрный</Color>
-    <Brand>Без бренда</Brand>
-    <Condition>Новое с биркой</Condition>
-    <Season>Демисезон</Season>
-    <Availability>В наличии</Availability>
-    <Quantity>5</Quantity>
-    <Delivery>Курьер</Delivery>
-    <Price>1990</Price>
-    <Title>Рубашка мужская проверка</Title>
-    <Description><![CDATA[Проверка параметров категории. Новое изделие с биркой, размер 48-52. Отправка Авито Доставкой по России. Самовывоз в Балашихе. Проверка параметров категории. Новое изделие с биркой, размер 48-52. Отправка Авито Доставкой по России. Самовывоз в Балашихе. Проверка параметров категории. Новое изделие с биркой, размер 48-52. Отправка Авито Доставкой по России. Самовывоз в Балашихе. ]]></Description>
-    <Address>Московская обл., Балашиха</Address>
-    <Images><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/spb-001/01.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/spb-001/02.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/spb-001/03.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/spb-001/04.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/spb-001/05.jpg"/></Images>
-  </Ad>
-  <Ad>
     <Id>probe2-kur</Id>
     <Category>Одежда, обувь, аксессуары</Category>
     <GoodsType>Мужская одежда</GoodsType>
@@ -10145,27 +10082,6 @@
     <Delivery>Курьер</Delivery>
     <Price>1990</Price>
     <Title>Куртка мужская проверка</Title>
-    <Description><![CDATA[Проверка параметров категории. Новое изделие с биркой, размер 48-52. Отправка Авито Доставкой по России. Самовывоз в Балашихе. Проверка параметров категории. Новое изделие с биркой, размер 48-52. Отправка Авито Доставкой по России. Самовывоз в Балашихе. Проверка параметров категории. Новое изделие с биркой, размер 48-52. Отправка Авито Доставкой по России. Самовывоз в Балашихе. ]]></Description>
-    <Address>Московская обл., Балашиха</Address>
-    <Images><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/spb-001/01.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/spb-001/02.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/spb-001/03.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/spb-001/04.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/spb-001/05.jpg"/></Images>
-  </Ad>
-  <Ad>
-    <Id>probe2-hud</Id>
-    <Category>Одежда, обувь, аксессуары</Category>
-    <GoodsType>Мужская одежда</GoodsType>
-    <GoodsSubType>Худи</GoodsSubType>
-    <Apparel>Кофты и футболки</Apparel>
-    <AdType>Товар приобретен на продажу</AdType>
-    <Size>50 (L)</Size>
-    <Color>Чёрный</Color>
-    <Brand>Без бренда</Brand>
-    <Condition>Новое с биркой</Condition>
-    <Season>Демисезон</Season>
-    <Availability>В наличии</Availability>
-    <Quantity>5</Quantity>
-    <Delivery>Курьер</Delivery>
-    <Price>1990</Price>
-    <Title>Худи мужское проверка</Title>
     <Description><![CDATA[Проверка параметров категории. Новое изделие с биркой, размер 48-52. Отправка Авито Доставкой по России. Самовывоз в Балашихе. Проверка параметров категории. Новое изделие с биркой, размер 48-52. Отправка Авито Доставкой по России. Самовывоз в Балашихе. Проверка параметров категории. Новое изделие с биркой, размер 48-52. Отправка Авито Доставкой по России. Самовывоз в Балашихе. ]]></Description>
     <Address>Московская обл., Балашиха</Address>
     <Images><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/spb-001/01.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/spb-001/02.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/spb-001/03.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/spb-001/04.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/spb-001/05.jpg"/></Images>
