@@ -2777,7 +2777,25 @@
     <Address>Москва</Address>
     <Images><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/msk-spb3-010/01.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/msk-spb3-010/02.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/msk-spb3-010/03.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/msk-spb3-010/04.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/msk-spb3-010/05.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/msk-spb3-010/06.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/msk-spb3-010/07.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/msk-spb3-010/08.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/msk-spb3-010/09.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/msk-spb3-010/10.jpg"/></Images>
   </Ad>
-  <Ad><Id>bal-c13161</Id><Category>Одежда, обувь, аксессуары</Category><GoodsType>Мужская одежда</GoodsType><GoodsSubType>Жилеты</GoodsSubType><Apparel>Верхняя одежда</Apparel><AdType>Товар приобретен на продажу</AdType><Size>50</Size><Color>Серый</Color><Brand>Без бренда</Brand><Condition>Новое с биркой</Condition><Season>Демисезон</Season><Availability>В наличии</Availability><Quantity>5</Quantity><Delivery>Курьер</Delivery><Price>3330</Price><Title>Жилет мужская, 46-54</Title><Description><![CDATA[Жилет мужской, новое изделие с фабрики, с биркой.
+  <Ad>
+    <Id>bal-c13161</Id>
+    <Category>Одежда, обувь, аксессуары</Category>
+    <GoodsType>Мужская одежда</GoodsType>
+    <GoodsSubType>Жилеты</GoodsSubType>
+    <Apparel>Верхняя одежда</Apparel>
+    <ApparelType>Жилеты</ApparelType>
+    <AdType>Товар приобретен на продажу</AdType>
+    <Size>50</Size>
+    <Color>Чёрный</Color>
+    <Brand>Без бренда</Brand>
+    <Condition>Новое с биркой</Condition>
+    <Season>Демисезон</Season>
+    <Availability>В наличии</Availability>
+    <Quantity>5</Quantity>
+    <Delivery>Курьер</Delivery>
+    <Price>3330</Price>
+    <Title>Жилет мужская, 46-54</Title>
+    <Description><![CDATA[Жилет мужской, новое изделие с фабрики, с биркой.
 Размеры: 46-54. Материал: плотная ткань.
 Качество фабричное, пошив аккуратный, фурнитура рабочая.
 
@@ -2788,8 +2806,29 @@
 Самовывоз: Балашиха. Отправка Авито Доставкой по всей России, упаковка надёжная.
 Наличие и размеры уточняйте в сообщениях — отвечаем быстро.
 Возврат по правилам Авито.
-Опт: от 4 шт — скидка 20%, от 6 шт — 30%. Работаем с магазинами и перепродавцами.]]></Description><Address>Московская обл., Балашиха, мкр-н Железнодорожный</Address><Images><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/bal-c13161/01.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/bal-c13161/02.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/bal-c13161/03.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/bal-c13161/04.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/bal-c13161/05.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/bal-c13161/06.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/bal-c13161/07.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/bal-c13161/08.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/bal-c13161/09.jpg"/></Images></Ad>
-  <Ad><Id>reu-c13161</Id><Category>Одежда, обувь, аксессуары</Category><GoodsType>Мужская одежда</GoodsType><GoodsSubType>Жилеты</GoodsSubType><Apparel>Верхняя одежда</Apparel><AdType>Товар приобретен на продажу</AdType><Size>50</Size><Color>Серый</Color><Brand>Без бренда</Brand><Condition>Новое с биркой</Condition><Season>Демисезон</Season><Availability>В наличии</Availability><Quantity>5</Quantity><Delivery>Курьер</Delivery><Price>3330</Price><Title>Жилет мужская, 46-54</Title><Description><![CDATA[Жилет мужской, новое изделие с фабрики, с биркой.
+Опт: от 4 шт — скидка 20%, от 6 шт — 30%. Работаем с магазинами и перепродавцами.]]></Description>
+    <Address>Московская обл., Балашиха, мкр-н Железнодорожный</Address>
+    <Images><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/bal-c13161/01.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/bal-c13161/02.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/bal-c13161/03.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/bal-c13161/04.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/bal-c13161/05.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/bal-c13161/06.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/bal-c13161/07.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/bal-c13161/08.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/bal-c13161/09.jpg"/></Images>
+  </Ad>
+  <Ad>
+    <Id>reu-c13161</Id>
+    <Category>Одежда, обувь, аксессуары</Category>
+    <GoodsType>Мужская одежда</GoodsType>
+    <GoodsSubType>Жилеты</GoodsSubType>
+    <Apparel>Верхняя одежда</Apparel>
+    <ApparelType>Жилеты</ApparelType>
+    <AdType>Товар приобретен на продажу</AdType>
+    <Size>50</Size>
+    <Color>Чёрный</Color>
+    <Brand>Без бренда</Brand>
+    <Condition>Новое с биркой</Condition>
+    <Season>Демисезон</Season>
+    <Availability>В наличии</Availability>
+    <Quantity>5</Quantity>
+    <Delivery>Курьер</Delivery>
+    <Price>3330</Price>
+    <Title>Жилет мужская, 46-54</Title>
+    <Description><![CDATA[Жилет мужской, новое изделие с фабрики, с биркой.
 Размеры: 46-54. Материал: плотная ткань.
 Качество фабричное, пошив аккуратный, фурнитура рабочая.
 
@@ -2800,8 +2839,29 @@
 Самовывоз: Реутов. Отправка Авито Доставкой по всей России, упаковка надёжная.
 Наличие и размеры уточняйте в сообщениях — отвечаем быстро.
 Возврат по правилам Авито.
-Опт: от 4 шт — скидка 20%, от 6 шт — 30%. Работаем с магазинами и перепродавцами.]]></Description><Address>Московская обл., Реутов</Address><Images><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/reu-c13161/01.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/reu-c13161/02.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/reu-c13161/03.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/reu-c13161/04.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/reu-c13161/05.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/reu-c13161/06.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/reu-c13161/07.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/reu-c13161/08.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/reu-c13161/09.jpg"/></Images></Ad>
-  <Ad><Id>msk-c13161</Id><Category>Одежда, обувь, аксессуары</Category><GoodsType>Мужская одежда</GoodsType><GoodsSubType>Жилеты</GoodsSubType><Apparel>Верхняя одежда</Apparel><AdType>Товар приобретен на продажу</AdType><Size>50</Size><Color>Серый</Color><Brand>Без бренда</Brand><Condition>Новое с биркой</Condition><Season>Демисезон</Season><Availability>В наличии</Availability><Quantity>5</Quantity><Delivery>Курьер</Delivery><Price>3330</Price><Title>Жилет мужская, 46-54</Title><Description><![CDATA[Жилет мужской, новое изделие с фабрики, с биркой.
+Опт: от 4 шт — скидка 20%, от 6 шт — 30%. Работаем с магазинами и перепродавцами.]]></Description>
+    <Address>Московская обл., Реутов</Address>
+    <Images><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/reu-c13161/01.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/reu-c13161/02.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/reu-c13161/03.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/reu-c13161/04.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/reu-c13161/05.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/reu-c13161/06.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/reu-c13161/07.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/reu-c13161/08.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/reu-c13161/09.jpg"/></Images>
+  </Ad>
+  <Ad>
+    <Id>msk-c13161</Id>
+    <Category>Одежда, обувь, аксессуары</Category>
+    <GoodsType>Мужская одежда</GoodsType>
+    <GoodsSubType>Жилеты</GoodsSubType>
+    <Apparel>Верхняя одежда</Apparel>
+    <ApparelType>Жилеты</ApparelType>
+    <AdType>Товар приобретен на продажу</AdType>
+    <Size>50</Size>
+    <Color>Чёрный</Color>
+    <Brand>Без бренда</Brand>
+    <Condition>Новое с биркой</Condition>
+    <Season>Демисезон</Season>
+    <Availability>В наличии</Availability>
+    <Quantity>5</Quantity>
+    <Delivery>Курьер</Delivery>
+    <Price>3330</Price>
+    <Title>Жилет мужская, 46-54</Title>
+    <Description><![CDATA[Жилет мужской, новое изделие с фабрики, с биркой.
 Размеры: 46-54. Материал: плотная ткань.
 Качество фабричное, пошив аккуратный, фурнитура рабочая.
 
@@ -2812,8 +2872,29 @@
 Самовывоз: Москва. Отправка Авито Доставкой по всей России, упаковка надёжная.
 Наличие и размеры уточняйте в сообщениях — отвечаем быстро.
 Возврат по правилам Авито.
-Опт: от 4 шт — скидка 20%, от 6 шт — 30%. Работаем с магазинами и перепродавцами.]]></Description><Address>Москва</Address><Images><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/msk-c13161/01.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/msk-c13161/02.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/msk-c13161/03.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/msk-c13161/04.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/msk-c13161/05.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/msk-c13161/06.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/msk-c13161/07.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/msk-c13161/08.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/msk-c13161/09.jpg"/></Images></Ad>
-  <Ad><Id>lub-c13161</Id><Category>Одежда, обувь, аксессуары</Category><GoodsType>Мужская одежда</GoodsType><GoodsSubType>Жилеты</GoodsSubType><Apparel>Верхняя одежда</Apparel><AdType>Товар приобретен на продажу</AdType><Size>50</Size><Color>Серый</Color><Brand>Без бренда</Brand><Condition>Новое с биркой</Condition><Season>Демисезон</Season><Availability>В наличии</Availability><Quantity>5</Quantity><Delivery>Курьер</Delivery><Price>3330</Price><Title>Жилет мужская, 46-54</Title><Description><![CDATA[Жилет мужской, новое изделие с фабрики, с биркой.
+Опт: от 4 шт — скидка 20%, от 6 шт — 30%. Работаем с магазинами и перепродавцами.]]></Description>
+    <Address>Москва</Address>
+    <Images><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/msk-c13161/01.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/msk-c13161/02.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/msk-c13161/03.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/msk-c13161/04.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/msk-c13161/05.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/msk-c13161/06.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/msk-c13161/07.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/msk-c13161/08.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/msk-c13161/09.jpg"/></Images>
+  </Ad>
+  <Ad>
+    <Id>lub-c13161</Id>
+    <Category>Одежда, обувь, аксессуары</Category>
+    <GoodsType>Мужская одежда</GoodsType>
+    <GoodsSubType>Жилеты</GoodsSubType>
+    <Apparel>Верхняя одежда</Apparel>
+    <ApparelType>Жилеты</ApparelType>
+    <AdType>Товар приобретен на продажу</AdType>
+    <Size>50</Size>
+    <Color>Чёрный</Color>
+    <Brand>Без бренда</Brand>
+    <Condition>Новое с биркой</Condition>
+    <Season>Демисезон</Season>
+    <Availability>В наличии</Availability>
+    <Quantity>5</Quantity>
+    <Delivery>Курьер</Delivery>
+    <Price>3330</Price>
+    <Title>Жилет мужская, 46-54</Title>
+    <Description><![CDATA[Жилет мужской, новое изделие с фабрики, с биркой.
 Размеры: 46-54. Материал: плотная ткань.
 Качество фабричное, пошив аккуратный, фурнитура рабочая.
 
@@ -2824,8 +2905,29 @@
 Самовывоз: Люберцы. Отправка Авито Доставкой по всей России, упаковка надёжная.
 Наличие и размеры уточняйте в сообщениях — отвечаем быстро.
 Возврат по правилам Авито.
-Опт: от 4 шт — скидка 20%, от 6 шт — 30%. Работаем с магазинами и перепродавцами.]]></Description><Address>Московская обл., Люберцы</Address><Images><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/lub-c13161/01.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/lub-c13161/02.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/lub-c13161/03.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/lub-c13161/04.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/lub-c13161/05.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/lub-c13161/06.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/lub-c13161/07.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/lub-c13161/08.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/lub-c13161/09.jpg"/></Images></Ad>
-  <Ad><Id>myt-c13161</Id><Category>Одежда, обувь, аксессуары</Category><GoodsType>Мужская одежда</GoodsType><GoodsSubType>Жилеты</GoodsSubType><Apparel>Верхняя одежда</Apparel><AdType>Товар приобретен на продажу</AdType><Size>50</Size><Color>Серый</Color><Brand>Без бренда</Brand><Condition>Новое с биркой</Condition><Season>Демисезон</Season><Availability>В наличии</Availability><Quantity>5</Quantity><Delivery>Курьер</Delivery><Price>3330</Price><Title>Жилет мужская, 46-54</Title><Description><![CDATA[Жилет мужской, новое изделие с фабрики, с биркой.
+Опт: от 4 шт — скидка 20%, от 6 шт — 30%. Работаем с магазинами и перепродавцами.]]></Description>
+    <Address>Московская обл., Люберцы</Address>
+    <Images><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/lub-c13161/01.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/lub-c13161/02.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/lub-c13161/03.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/lub-c13161/04.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/lub-c13161/05.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/lub-c13161/06.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/lub-c13161/07.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/lub-c13161/08.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/lub-c13161/09.jpg"/></Images>
+  </Ad>
+  <Ad>
+    <Id>myt-c13161</Id>
+    <Category>Одежда, обувь, аксессуары</Category>
+    <GoodsType>Мужская одежда</GoodsType>
+    <GoodsSubType>Жилеты</GoodsSubType>
+    <Apparel>Верхняя одежда</Apparel>
+    <ApparelType>Жилеты</ApparelType>
+    <AdType>Товар приобретен на продажу</AdType>
+    <Size>50</Size>
+    <Color>Чёрный</Color>
+    <Brand>Без бренда</Brand>
+    <Condition>Новое с биркой</Condition>
+    <Season>Демисезон</Season>
+    <Availability>В наличии</Availability>
+    <Quantity>5</Quantity>
+    <Delivery>Курьер</Delivery>
+    <Price>3330</Price>
+    <Title>Жилет мужская, 46-54</Title>
+    <Description><![CDATA[Жилет мужской, новое изделие с фабрики, с биркой.
 Размеры: 46-54. Материал: плотная ткань.
 Качество фабричное, пошив аккуратный, фурнитура рабочая.
 
@@ -2836,8 +2938,29 @@
 Самовывоз: Мытищи. Отправка Авито Доставкой по всей России, упаковка надёжная.
 Наличие и размеры уточняйте в сообщениях — отвечаем быстро.
 Возврат по правилам Авито.
-Опт: от 4 шт — скидка 20%, от 6 шт — 30%. Работаем с магазинами и перепродавцами.]]></Description><Address>Московская обл., Мытищи</Address><Images><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/myt-c13161/01.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/myt-c13161/02.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/myt-c13161/03.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/myt-c13161/04.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/myt-c13161/05.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/myt-c13161/06.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/myt-c13161/07.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/myt-c13161/08.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/myt-c13161/09.jpg"/></Images></Ad>
-  <Ad><Id>kor-c13161</Id><Category>Одежда, обувь, аксессуары</Category><GoodsType>Мужская одежда</GoodsType><GoodsSubType>Жилеты</GoodsSubType><Apparel>Верхняя одежда</Apparel><AdType>Товар приобретен на продажу</AdType><Size>50</Size><Color>Серый</Color><Brand>Без бренда</Brand><Condition>Новое с биркой</Condition><Season>Демисезон</Season><Availability>В наличии</Availability><Quantity>5</Quantity><Delivery>Курьер</Delivery><Price>3330</Price><Title>Жилет мужская, 46-54</Title><Description><![CDATA[Жилет мужской, новое изделие с фабрики, с биркой.
+Опт: от 4 шт — скидка 20%, от 6 шт — 30%. Работаем с магазинами и перепродавцами.]]></Description>
+    <Address>Московская обл., Мытищи</Address>
+    <Images><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/myt-c13161/01.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/myt-c13161/02.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/myt-c13161/03.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/myt-c13161/04.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/myt-c13161/05.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/myt-c13161/06.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/myt-c13161/07.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/myt-c13161/08.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/myt-c13161/09.jpg"/></Images>
+  </Ad>
+  <Ad>
+    <Id>kor-c13161</Id>
+    <Category>Одежда, обувь, аксессуары</Category>
+    <GoodsType>Мужская одежда</GoodsType>
+    <GoodsSubType>Жилеты</GoodsSubType>
+    <Apparel>Верхняя одежда</Apparel>
+    <ApparelType>Жилеты</ApparelType>
+    <AdType>Товар приобретен на продажу</AdType>
+    <Size>50</Size>
+    <Color>Чёрный</Color>
+    <Brand>Без бренда</Brand>
+    <Condition>Новое с биркой</Condition>
+    <Season>Демисезон</Season>
+    <Availability>В наличии</Availability>
+    <Quantity>5</Quantity>
+    <Delivery>Курьер</Delivery>
+    <Price>3330</Price>
+    <Title>Жилет мужская, 46-54</Title>
+    <Description><![CDATA[Жилет мужской, новое изделие с фабрики, с биркой.
 Размеры: 46-54. Материал: плотная ткань.
 Качество фабричное, пошив аккуратный, фурнитура рабочая.
 
@@ -2848,5 +2971,366 @@
 Самовывоз: Королёв. Отправка Авито Доставкой по всей России, упаковка надёжная.
 Наличие и размеры уточняйте в сообщениях — отвечаем быстро.
 Возврат по правилам Авито.
-Опт: от 4 шт — скидка 20%, от 6 шт — 30%. Работаем с магазинами и перепродавцами.]]></Description><Address>Московская обл., Королёв</Address><Images><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/kor-c13161/01.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/kor-c13161/02.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/kor-c13161/03.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/kor-c13161/04.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/kor-c13161/05.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/kor-c13161/06.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/kor-c13161/07.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/kor-c13161/08.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/kor-c13161/09.jpg"/></Images></Ad>
+Опт: от 4 шт — скидка 20%, от 6 шт — 30%. Работаем с магазинами и перепродавцами.]]></Description>
+    <Address>Московская обл., Королёв</Address>
+    <Images><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/kor-c13161/01.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/kor-c13161/02.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/kor-c13161/03.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/kor-c13161/04.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/kor-c13161/05.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/kor-c13161/06.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/kor-c13161/07.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/kor-c13161/08.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/kor-c13161/09.jpg"/></Images>
+  </Ad>
+  <Ad>
+    <Id>bal-c12868</Id>
+    <Category>Одежда, обувь, аксессуары</Category>
+    <GoodsType>Мужская одежда</GoodsType>
+    <GoodsSubType>Жилеты</GoodsSubType>
+    <Apparel>Верхняя одежда</Apparel>
+    <ApparelType>Жилеты</ApparelType>
+    <AdType>Товар приобретен на продажу</AdType>
+    <Size>50</Size>
+    <Color>Чёрный</Color>
+    <Brand>Без бренда</Brand>
+    <Condition>Новое с биркой</Condition>
+    <Season>Демисезон</Season>
+    <Availability>В наличии</Availability>
+    <Quantity>5</Quantity>
+    <Delivery>Курьер</Delivery>
+    <Price>3330</Price>
+    <Title>Жилет мужская, 46-54</Title>
+    <Description><![CDATA[Жилет мужской, новое изделие с фабрики, с биркой.
+Размеры: 46-54. Материал: плотная ткань.
+Качество фабричное, пошив аккуратный, фурнитура рабочая.
+
+• Плотная ткань, держит форму
+• Аккуратные швы и ровная строчка
+• Подходит на каждый день и для спорта
+
+Самовывоз: Балашиха. Отправка Авито Доставкой по всей России, упаковка надёжная.
+Наличие и размеры уточняйте в сообщениях — отвечаем быстро.
+Возврат по правилам Авито.
+Опт: от 4 шт — скидка 20%, от 6 шт — 30%. Работаем с магазинами и перепродавцами.]]></Description>
+    <Address>Московская обл., Балашиха, мкр-н Железнодорожный</Address>
+    <Images><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/bal-c12868/01.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/bal-c12868/02.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/bal-c12868/03.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/bal-c12868/04.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/bal-c12868/05.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/bal-c12868/06.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/bal-c12868/07.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/bal-c12868/08.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/bal-c12868/09.jpg"/></Images>
+  </Ad>
+  <Ad>
+    <Id>reu-c12868</Id>
+    <Category>Одежда, обувь, аксессуары</Category>
+    <GoodsType>Мужская одежда</GoodsType>
+    <GoodsSubType>Жилеты</GoodsSubType>
+    <Apparel>Верхняя одежда</Apparel>
+    <ApparelType>Жилеты</ApparelType>
+    <AdType>Товар приобретен на продажу</AdType>
+    <Size>50</Size>
+    <Color>Чёрный</Color>
+    <Brand>Без бренда</Brand>
+    <Condition>Новое с биркой</Condition>
+    <Season>Демисезон</Season>
+    <Availability>В наличии</Availability>
+    <Quantity>5</Quantity>
+    <Delivery>Курьер</Delivery>
+    <Price>3330</Price>
+    <Title>Жилет мужская, 46-54</Title>
+    <Description><![CDATA[Жилет мужской, новое изделие с фабрики, с биркой.
+Размеры: 46-54. Материал: плотная ткань.
+Качество фабричное, пошив аккуратный, фурнитура рабочая.
+
+• Плотная ткань, держит форму
+• Аккуратные швы и ровная строчка
+• Подходит на каждый день и для спорта
+
+Самовывоз: Реутов. Отправка Авито Доставкой по всей России, упаковка надёжная.
+Наличие и размеры уточняйте в сообщениях — отвечаем быстро.
+Возврат по правилам Авито.
+Опт: от 4 шт — скидка 20%, от 6 шт — 30%. Работаем с магазинами и перепродавцами.]]></Description>
+    <Address>Московская обл., Реутов</Address>
+    <Images><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/reu-c12868/01.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/reu-c12868/02.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/reu-c12868/03.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/reu-c12868/04.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/reu-c12868/05.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/reu-c12868/06.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/reu-c12868/07.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/reu-c12868/08.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/reu-c12868/09.jpg"/></Images>
+  </Ad>
+  <Ad>
+    <Id>msk-c12868</Id>
+    <Category>Одежда, обувь, аксессуары</Category>
+    <GoodsType>Мужская одежда</GoodsType>
+    <GoodsSubType>Жилеты</GoodsSubType>
+    <Apparel>Верхняя одежда</Apparel>
+    <ApparelType>Жилеты</ApparelType>
+    <AdType>Товар приобретен на продажу</AdType>
+    <Size>50</Size>
+    <Color>Чёрный</Color>
+    <Brand>Без бренда</Brand>
+    <Condition>Новое с биркой</Condition>
+    <Season>Демисезон</Season>
+    <Availability>В наличии</Availability>
+    <Quantity>5</Quantity>
+    <Delivery>Курьер</Delivery>
+    <Price>3330</Price>
+    <Title>Жилет мужская, 46-54</Title>
+    <Description><![CDATA[Жилет мужской, новое изделие с фабрики, с биркой.
+Размеры: 46-54. Материал: плотная ткань.
+Качество фабричное, пошив аккуратный, фурнитура рабочая.
+
+• Плотная ткань, держит форму
+• Аккуратные швы и ровная строчка
+• Подходит на каждый день и для спорта
+
+Самовывоз: Москва. Отправка Авито Доставкой по всей России, упаковка надёжная.
+Наличие и размеры уточняйте в сообщениях — отвечаем быстро.
+Возврат по правилам Авито.
+Опт: от 4 шт — скидка 20%, от 6 шт — 30%. Работаем с магазинами и перепродавцами.]]></Description>
+    <Address>Москва</Address>
+    <Images><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/msk-c12868/01.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/msk-c12868/02.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/msk-c12868/03.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/msk-c12868/04.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/msk-c12868/05.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/msk-c12868/06.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/msk-c12868/07.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/msk-c12868/08.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/msk-c12868/09.jpg"/></Images>
+  </Ad>
+  <Ad>
+    <Id>lub-c12868</Id>
+    <Category>Одежда, обувь, аксессуары</Category>
+    <GoodsType>Мужская одежда</GoodsType>
+    <GoodsSubType>Жилеты</GoodsSubType>
+    <Apparel>Верхняя одежда</Apparel>
+    <ApparelType>Жилеты</ApparelType>
+    <AdType>Товар приобретен на продажу</AdType>
+    <Size>50</Size>
+    <Color>Чёрный</Color>
+    <Brand>Без бренда</Brand>
+    <Condition>Новое с биркой</Condition>
+    <Season>Демисезон</Season>
+    <Availability>В наличии</Availability>
+    <Quantity>5</Quantity>
+    <Delivery>Курьер</Delivery>
+    <Price>3330</Price>
+    <Title>Жилет мужская, 46-54</Title>
+    <Description><![CDATA[Жилет мужской, новое изделие с фабрики, с биркой.
+Размеры: 46-54. Материал: плотная ткань.
+Качество фабричное, пошив аккуратный, фурнитура рабочая.
+
+• Плотная ткань, держит форму
+• Аккуратные швы и ровная строчка
+• Подходит на каждый день и для спорта
+
+Самовывоз: Люберцы. Отправка Авито Доставкой по всей России, упаковка надёжная.
+Наличие и размеры уточняйте в сообщениях — отвечаем быстро.
+Возврат по правилам Авито.
+Опт: от 4 шт — скидка 20%, от 6 шт — 30%. Работаем с магазинами и перепродавцами.]]></Description>
+    <Address>Московская обл., Люберцы</Address>
+    <Images><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/lub-c12868/01.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/lub-c12868/02.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/lub-c12868/03.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/lub-c12868/04.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/lub-c12868/05.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/lub-c12868/06.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/lub-c12868/07.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/lub-c12868/08.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/lub-c12868/09.jpg"/></Images>
+  </Ad>
+  <Ad>
+    <Id>myt-c12868</Id>
+    <Category>Одежда, обувь, аксессуары</Category>
+    <GoodsType>Мужская одежда</GoodsType>
+    <GoodsSubType>Жилеты</GoodsSubType>
+    <Apparel>Верхняя одежда</Apparel>
+    <ApparelType>Жилеты</ApparelType>
+    <AdType>Товар приобретен на продажу</AdType>
+    <Size>50</Size>
+    <Color>Чёрный</Color>
+    <Brand>Без бренда</Brand>
+    <Condition>Новое с биркой</Condition>
+    <Season>Демисезон</Season>
+    <Availability>В наличии</Availability>
+    <Quantity>5</Quantity>
+    <Delivery>Курьер</Delivery>
+    <Price>3330</Price>
+    <Title>Жилет мужская, 46-54</Title>
+    <Description><![CDATA[Жилет мужской, новое изделие с фабрики, с биркой.
+Размеры: 46-54. Материал: плотная ткань.
+Качество фабричное, пошив аккуратный, фурнитура рабочая.
+
+• Плотная ткань, держит форму
+• Аккуратные швы и ровная строчка
+• Подходит на каждый день и для спорта
+
+Самовывоз: Мытищи. Отправка Авито Доставкой по всей России, упаковка надёжная.
+Наличие и размеры уточняйте в сообщениях — отвечаем быстро.
+Возврат по правилам Авито.
+Опт: от 4 шт — скидка 20%, от 6 шт — 30%. Работаем с магазинами и перепродавцами.]]></Description>
+    <Address>Московская обл., Мытищи</Address>
+    <Images><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/myt-c12868/01.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/myt-c12868/02.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/myt-c12868/03.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/myt-c12868/04.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/myt-c12868/05.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/myt-c12868/06.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/myt-c12868/07.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/myt-c12868/08.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/myt-c12868/09.jpg"/></Images>
+  </Ad>
+  <Ad>
+    <Id>kor-c12868</Id>
+    <Category>Одежда, обувь, аксессуары</Category>
+    <GoodsType>Мужская одежда</GoodsType>
+    <GoodsSubType>Жилеты</GoodsSubType>
+    <Apparel>Верхняя одежда</Apparel>
+    <ApparelType>Жилеты</ApparelType>
+    <AdType>Товар приобретен на продажу</AdType>
+    <Size>50</Size>
+    <Color>Чёрный</Color>
+    <Brand>Без бренда</Brand>
+    <Condition>Новое с биркой</Condition>
+    <Season>Демисезон</Season>
+    <Availability>В наличии</Availability>
+    <Quantity>5</Quantity>
+    <Delivery>Курьер</Delivery>
+    <Price>3330</Price>
+    <Title>Жилет мужская, 46-54</Title>
+    <Description><![CDATA[Жилет мужской, новое изделие с фабрики, с биркой.
+Размеры: 46-54. Материал: плотная ткань.
+Качество фабричное, пошив аккуратный, фурнитура рабочая.
+
+• Плотная ткань, держит форму
+• Аккуратные швы и ровная строчка
+• Подходит на каждый день и для спорта
+
+Самовывоз: Королёв. Отправка Авито Доставкой по всей России, упаковка надёжная.
+Наличие и размеры уточняйте в сообщениях — отвечаем быстро.
+Возврат по правилам Авито.
+Опт: от 4 шт — скидка 20%, от 6 шт — 30%. Работаем с магазинами и перепродавцами.]]></Description>
+    <Address>Московская обл., Королёв</Address>
+    <Images><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/kor-c12868/01.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/kor-c12868/02.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/kor-c12868/03.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/kor-c12868/04.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/kor-c12868/05.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/kor-c12868/06.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/kor-c12868/07.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/kor-c12868/08.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/kor-c12868/09.jpg"/></Images>
+  </Ad>
+  <Ad>
+    <Id>bal-c12859</Id>
+    <Category>Одежда, обувь, аксессуары</Category>
+    <GoodsType>Мужская одежда</GoodsType>
+    <GoodsSubType>Жилеты</GoodsSubType>
+    <Apparel>Верхняя одежда</Apparel>
+    <ApparelType>Жилеты</ApparelType>
+    <AdType>Товар приобретен на продажу</AdType>
+    <Size>50</Size>
+    <Color>Чёрный</Color>
+    <Brand>Без бренда</Brand>
+    <Condition>Новое с биркой</Condition>
+    <Season>Демисезон</Season>
+    <Availability>В наличии</Availability>
+    <Quantity>5</Quantity>
+    <Delivery>Курьер</Delivery>
+    <Price>3330</Price>
+    <Title>Жилет мужская, 46-54</Title>
+    <Description><![CDATA[Жилет мужской, новое изделие с фабрики, с биркой.
+Размеры: 46-54. Материал: плотная ткань.
+
+• Плотная ткань, держит форму
+• Аккуратные швы и ровная строчка
+• Подходит на каждый день и для спорта
+
+Самовывоз: Балашиха. Отправка Авито Доставкой по всей России, упаковка надёжная.
+Наличие и размеры уточняйте в сообщениях — отвечаем быстро.
+Возврат по правилам Авито.
+Опт: от 4 шт — скидка 20%, от 6 шт — 30%. Работаем с магазинами и перепродавцами.]]></Description>
+    <Address>Московская обл., Балашиха, мкр-н Железнодорожный</Address>
+    <Images><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/bal-c12859/01.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/bal-c12859/02.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/bal-c12859/03.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/bal-c12859/04.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/bal-c12859/05.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/bal-c12859/06.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/bal-c12859/07.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/bal-c12859/08.jpg"/></Images>
+  </Ad>
+  <Ad>
+    <Id>msk-c12859</Id>
+    <Category>Одежда, обувь, аксессуары</Category>
+    <GoodsType>Мужская одежда</GoodsType>
+    <GoodsSubType>Жилеты</GoodsSubType>
+    <Apparel>Верхняя одежда</Apparel>
+    <ApparelType>Жилеты</ApparelType>
+    <AdType>Товар приобретен на продажу</AdType>
+    <Size>50</Size>
+    <Color>Чёрный</Color>
+    <Brand>Без бренда</Brand>
+    <Condition>Новое с биркой</Condition>
+    <Season>Демисезон</Season>
+    <Availability>В наличии</Availability>
+    <Quantity>5</Quantity>
+    <Delivery>Курьер</Delivery>
+    <Price>3330</Price>
+    <Title>Жилет мужская, 46-54</Title>
+    <Description><![CDATA[Жилет мужской, новое изделие с фабрики, с биркой.
+Размеры: 46-54. Материал: плотная ткань.
+
+• Плотная ткань, держит форму
+• Аккуратные швы и ровная строчка
+• Подходит на каждый день и для спорта
+
+Самовывоз: Москва. Отправка Авито Доставкой по всей России, упаковка надёжная.
+Наличие и размеры уточняйте в сообщениях — отвечаем быстро.
+Возврат по правилам Авито.
+Опт: от 4 шт — скидка 20%, от 6 шт — 30%. Работаем с магазинами и перепродавцами.]]></Description>
+    <Address>Москва</Address>
+    <Images><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/msk-c12859/01.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/msk-c12859/02.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/msk-c12859/03.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/msk-c12859/04.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/msk-c12859/05.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/msk-c12859/06.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/msk-c12859/07.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/msk-c12859/08.jpg"/></Images>
+  </Ad>
+  <Ad>
+    <Id>lub-c12859</Id>
+    <Category>Одежда, обувь, аксессуары</Category>
+    <GoodsType>Мужская одежда</GoodsType>
+    <GoodsSubType>Жилеты</GoodsSubType>
+    <Apparel>Верхняя одежда</Apparel>
+    <ApparelType>Жилеты</ApparelType>
+    <AdType>Товар приобретен на продажу</AdType>
+    <Size>50</Size>
+    <Color>Чёрный</Color>
+    <Brand>Без бренда</Brand>
+    <Condition>Новое с биркой</Condition>
+    <Season>Демисезон</Season>
+    <Availability>В наличии</Availability>
+    <Quantity>5</Quantity>
+    <Delivery>Курьер</Delivery>
+    <Price>3330</Price>
+    <Title>Жилет мужская, 46-54</Title>
+    <Description><![CDATA[Жилет мужской, новое изделие с фабрики, с биркой.
+Размеры: 46-54. Материал: плотная ткань.
+
+• Плотная ткань, держит форму
+• Аккуратные швы и ровная строчка
+• Подходит на каждый день и для спорта
+
+Самовывоз: Люберцы. Отправка Авито Доставкой по всей России, упаковка надёжная.
+Наличие и размеры уточняйте в сообщениях — отвечаем быстро.
+Возврат по правилам Авито.
+Опт: от 4 шт — скидка 20%, от 6 шт — 30%. Работаем с магазинами и перепродавцами.]]></Description>
+    <Address>Московская обл., Люберцы</Address>
+    <Images><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/lub-c12859/01.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/lub-c12859/02.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/lub-c12859/03.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/lub-c12859/04.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/lub-c12859/05.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/lub-c12859/06.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/lub-c12859/07.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/lub-c12859/08.jpg"/></Images>
+  </Ad>
+  <Ad>
+    <Id>myt-c12859</Id>
+    <Category>Одежда, обувь, аксессуары</Category>
+    <GoodsType>Мужская одежда</GoodsType>
+    <GoodsSubType>Жилеты</GoodsSubType>
+    <Apparel>Верхняя одежда</Apparel>
+    <ApparelType>Жилеты</ApparelType>
+    <AdType>Товар приобретен на продажу</AdType>
+    <Size>50</Size>
+    <Color>Чёрный</Color>
+    <Brand>Без бренда</Brand>
+    <Condition>Новое с биркой</Condition>
+    <Season>Демисезон</Season>
+    <Availability>В наличии</Availability>
+    <Quantity>5</Quantity>
+    <Delivery>Курьер</Delivery>
+    <Price>3330</Price>
+    <Title>Жилет мужская, 46-54</Title>
+    <Description><![CDATA[Жилет мужской, новое изделие с фабрики, с биркой.
+Размеры: 46-54. Материал: плотная ткань.
+
+• Плотная ткань, держит форму
+• Аккуратные швы и ровная строчка
+• Подходит на каждый день и для спорта
+
+Самовывоз: Мытищи. Отправка Авито Доставкой по всей России, упаковка надёжная.
+Наличие и размеры уточняйте в сообщениях — отвечаем быстро.
+Возврат по правилам Авито.
+Опт: от 4 шт — скидка 20%, от 6 шт — 30%. Работаем с магазинами и перепродавцами.]]></Description>
+    <Address>Московская обл., Мытищи</Address>
+    <Images><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/myt-c12859/01.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/myt-c12859/02.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/myt-c12859/03.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/myt-c12859/04.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/myt-c12859/05.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/myt-c12859/06.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/myt-c12859/07.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/myt-c12859/08.jpg"/></Images>
+  </Ad>
+  <Ad>
+    <Id>kor-c12859</Id>
+    <Category>Одежда, обувь, аксессуары</Category>
+    <GoodsType>Мужская одежда</GoodsType>
+    <GoodsSubType>Жилеты</GoodsSubType>
+    <Apparel>Верхняя одежда</Apparel>
+    <ApparelType>Жилеты</ApparelType>
+    <AdType>Товар приобретен на продажу</AdType>
+    <Size>50</Size>
+    <Color>Чёрный</Color>
+    <Brand>Без бренда</Brand>
+    <Condition>Новое с биркой</Condition>
+    <Season>Демисезон</Season>
+    <Availability>В наличии</Availability>
+    <Quantity>5</Quantity>
+    <Delivery>Курьер</Delivery>
+    <Price>3330</Price>
+    <Title>Жилет мужская, 46-54</Title>
+    <Description><![CDATA[Жилет мужской, новое изделие с фабрики, с биркой.
+Размеры: 46-54. Материал: плотная ткань.
+
+• Плотная ткань, держит форму
+• Аккуратные швы и ровная строчка
+• Подходит на каждый день и для спорта
+
+Самовывоз: Королёв. Отправка Авито Доставкой по всей России, упаковка надёжная.
+Наличие и размеры уточняйте в сообщениях — отвечаем быстро.
+Возврат по правилам Авито.
+Опт: от 4 шт — скидка 20%, от 6 шт — 30%. Работаем с магазинами и перепродавцами.]]></Description>
+    <Address>Московская обл., Королёв</Address>
+    <Images><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/kor-c12859/01.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/kor-c12859/02.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/kor-c12859/03.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/kor-c12859/04.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/kor-c12859/05.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/kor-c12859/06.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/kor-c12859/07.jpg"/><Image url="https://raw.githubusercontent.com/biznes198011-ops/avito-dashboard/main/feed/clothes/kor-c12859/08.jpg"/></Images>
+  </Ad>
 </Ads>
