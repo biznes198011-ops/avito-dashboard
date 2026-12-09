@@ -1,0 +1,935 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Мужской Гардероб — рабочий стол</title>
+<style>
+:root{
+  --bg:#0e1014; --panel:#161a21; --panel2:#1d222b; --line:#2a303b;
+  --txt:#e8ecf2; --mut:#93a0b4; --gold:#f0c05a; --green:#4ade80; --red:#f87171;
+  --blue:#63a9ff; --violet:#a78bfa;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;background:var(--bg);color:var(--txt);
+  font:14px/1.45 -apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--blue);text-decoration:none}
+button{font:inherit;cursor:pointer}
+.app{display:flex;min-height:100vh}
+/* sidebar */
+.side{width:228px;flex:0 0 228px;background:#11141a;border-right:1px solid var(--line);
+  padding:18px 12px;position:sticky;top:0;height:100vh;overflow:auto}
+.logo{display:flex;gap:10px;align-items:center;margin:0 6px 18px}
+.logo .mark{width:38px;height:38px;border-radius:50%;border:2px solid var(--gold);
+  display:grid;place-items:center;font-weight:800;color:var(--gold);font-size:11px;letter-spacing:.5px}
+.logo b{display:block;font-size:14px;line-height:1.1}
+.logo span{font-size:11px;color:var(--mut)}
+.nav{display:flex;flex-direction:column;gap:3px}
+.nav button{background:none;border:0;color:var(--mut);text-align:left;padding:10px 12px;
+  border-radius:9px;display:flex;gap:9px;align-items:center;font-size:13.5px}
+.nav button:hover{background:#1a1f28;color:var(--txt)}
+.nav button.on{background:#222836;color:#fff;box-shadow:inset 3px 0 0 var(--gold)}
+.nav .ic{width:18px;text-align:center;opacity:.9}
+.side .foot{margin-top:18px;padding:10px 12px;border-top:1px solid var(--line);font-size:11px;color:var(--mut)}
+/* main */
+main{flex:1;min-width:0;padding:22px 26px 60px}
+.top{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;margin-bottom:18px;flex-wrap:wrap}
+h1{font-size:22px;margin:0}
+.sub{color:var(--mut);font-size:12.5px;margin-top:3px}
+.pill{display:inline-block;padding:4px 9px;border-radius:999px;font-size:11.5px;
+  border:1px solid var(--line);color:var(--mut);background:#141821}
+.pill.gold{color:var(--gold);border-color:#4a3d1c;background:#221d10}
+.pill.green{color:var(--green);border-color:#1c3b28;background:#122117}
+.pill.red{color:var(--red);border-color:#40201f;background:#241413}
+h2{font-size:17px;margin:26px 0 10px}
+h3{font-size:14px;margin:16px 0 8px;color:#cfd8e6}
+.hint{color:var(--mut);font-size:12.5px}
+.grid{display:grid;gap:14px}
+.g4{grid-template-columns:repeat(4,1fr)}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+@media(max-width:1100px){.g4{grid-template-columns:repeat(2,1fr)}.g3,.g2{grid-template-columns:1fr}}
+@media(max-width:760px){.side{display:none}main{padding:16px}}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px}
+.card h4{margin:0 0 6px;font-size:12px;color:var(--mut);font-weight:600;text-transform:uppercase;letter-spacing:.4px}
+.kpi{font-size:28px;font-weight:750;letter-spacing:-.5px}
+.kpi small{font-size:13px;color:var(--mut);font-weight:500;margin-left:6px}
+.delta{font-size:12px;margin-top:4px;color:var(--mut)}
+.bar{height:9px;border-radius:6px;background:#232a35;overflow:hidden;margin-top:10px}
+.bar>i{display:block;height:100%;border-radius:6px;background:var(--gold)}
+.bar.g>i{background:var(--green)} .bar.r>i{background:var(--red)} .bar.b>i{background:var(--blue)}
+.rowbar{display:grid;grid-template-columns:minmax(120px,1.1fr) 3fr 62px;gap:10px;align-items:center;margin:7px 0}
+.rowbar .lb{font-size:12.5px;color:#cfd8e6;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.rowbar .tr{height:14px;background:#222935;border-radius:5px;overflow:hidden}
+.rowbar .tr>i{display:block;height:100%;background:linear-gradient(90deg,#8a6b25,var(--gold))}
+.rowbar .vl{font-size:12px;color:var(--mut);text-align:right;font-variant-numeric:tabular-nums}
+table{width:100%;border-collapse:collapse;font-size:13px}
+th,td{padding:9px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{font-size:11.5px;color:var(--mut);text-transform:uppercase;letter-spacing:.4px;font-weight:600;position:sticky;top:0;background:var(--panel);z-index:2}
+tbody tr:hover{background:#1b2029}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.badge{display:inline-block;min-width:22px;text-align:center;padding:2px 7px;border-radius:6px;font-size:11.5px;font-weight:700}
+.bA{background:#173c26;color:#7ef0a5}.bB{background:#1d3348;color:#8cc6ff}
+.bC{background:#3c3315;color:#f3cf7a}.bD{background:#3d1d1c;color:#ff9d9d}
+.tag{display:inline-block;padding:1px 7px;border-radius:6px;background:#202733;color:var(--mut);font-size:11px;margin:1px 2px 1px 0}
+.tag.g{background:#14311f;color:#82e7a6}.tag.r{background:#341b1a;color:#ff9f9f}
+.tag.y{background:#332a12;color:#f3cf7a}.tag.b{background:#17293f;color:#8cc6ff}
+input,select,textarea{background:#10141a;border:1px solid var(--line);color:var(--txt);
+  border-radius:8px;padding:8px 10px;font:inherit;font-size:13px;width:100%}
+input:focus,select:focus,textarea:focus{outline:1px solid #3b4657}
+label{font-size:11.5px;color:var(--mut);display:block;margin-bottom:4px}
+.btn{background:#242c38;border:1px solid var(--line);color:var(--txt);padding:8px 12px;border-radius:9px;font-size:12.5px}
+.btn:hover{background:#2c3543}
+.btn.gold{background:linear-gradient(180deg,#f2c968,#dcae45);color:#231c07;border-color:#c79a36;font-weight:700}
+.btn.sm{padding:5px 9px;font-size:11.5px;border-radius:7px}
+.toolbar{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:12px 0}
+.toolbar input,.toolbar select{width:auto;min-width:130px}
+.scroll{max-height:70vh;overflow:auto;border:1px solid var(--line);border-radius:12px}
+.mono{font-family:ui-monospace,Consolas,monospace;font-size:12px;white-space:pre-wrap}
+.copy{background:#1d2531;border:1px solid var(--line);color:var(--mut);border-radius:6px;
+  padding:2px 7px;font-size:11px;margin-left:6px}
+.copy:hover{color:var(--txt)}
+.det{background:#131820;border-left:3px solid var(--gold);padding:14px;border-radius:0 10px 10px 0;margin:8px 0}
+.det h5{margin:0 0 6px;font-size:12px;color:var(--gold);text-transform:uppercase;letter-spacing:.4px}
+ul.clean{margin:6px 0;padding-left:18px}ul.clean li{margin:3px 0;font-size:13px}
+.chk{display:flex;gap:9px;align-items:flex-start;padding:7px 0;border-bottom:1px dashed #232a35}
+.chk input{width:16px;height:16px;margin-top:2px;flex:0 0 16px}
+.chk label{margin:0;color:var(--txt);font-size:13px}
+.donut{display:flex;gap:18px;align-items:center}
+.donut svg{flex:0 0 132px}
+.legend{font-size:12.5px;color:var(--mut);line-height:1.9}
+.legend b{color:var(--txt)}
+.hide{display:none!important}
+.modal{position:fixed;inset:0;background:rgba(5,7,10,.75);display:grid;place-items:center;padding:20px;z-index:50}
+.modal .box{background:var(--panel);border:1px solid var(--line);border-radius:16px;max-width:860px;
+  width:100%;max-height:88vh;overflow:auto;padding:20px}
+.stat-line{display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px dashed #232a35;font-size:13px}
+.stat-line span:last-child{font-variant-numeric:tabular-nums}
+.note{background:#151a22;border:1px solid var(--line);border-left:3px solid var(--blue);padding:10px 12px;border-radius:8px;font-size:12.5px;color:#c2ccdb}
+.warn{border-left-color:var(--red)}
+.ok{border-left-color:var(--green)}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}
+.tabs button{background:#171c24;border:1px solid var(--line);color:var(--mut);padding:6px 11px;border-radius:999px;font-size:12px}
+.tabs button.on{background:#2a3140;color:#fff;border-color:#3c4658}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media(max-width:900px){.split{grid-template-columns:1fr}}
+.kv{display:grid;grid-template-columns:170px 1fr;gap:6px 12px;font-size:13px}
+.kv div:nth-child(odd){color:var(--mut)}
+</style>
+</head>
+<body>
+<div class="app">
+<aside class="side">
+  <div class="logo">
+    <div class="mark">МГ</div>
+    <div><b>Мужской<br>Гардероб</b><span>рабочий стол</span></div>
+  </div>
+  <nav class="nav" id="nav">
+    <button data-tab="overview" class="on"><span class="ic">◧</span>Обзор</button>
+    <button data-tab="items"><span class="ic">▤</span>58 объявлений</button>
+    <button data-tab="comp"><span class="ic">◎</span>Конкуренты</button>
+    <button data-tab="demand"><span class="ic">↗</span>Спрос и гео</button>
+    <button data-tab="photo"><span class="ic">▣</span>Фото-тест</button>
+    <button data-tab="price"><span class="ic">₽</span>Цены и маржа</button>
+    <button data-tab="promo"><span class="ic">★</span>Продвижение</button>
+    <button data-tab="plan"><span class="ic">✓</span>План 14 дней</button>
+    <button data-tab="reviews"><span class="ic">☆</span>Отзывы</button>
+    <button data-tab="tools"><span class="ic">⚙</span>Инструменты</button>
+    <button data-tab="method"><span class="ic">?</span>Методика</button>
+  </nav>
+  <div class="foot">
+    Аудит обновляется каждые 2 дня.<br>
+    <span id="genDate">—</span>
+  </div>
+</aside>
+<main>
+  <div class="top">
+    <div>
+      <h1 id="pageTitle">Обзор проекта</h1>
+      <div class="sub" id="pageSub">Аудит 58 объявлений, рынок, конкуренты, план роста</div>
+    </div>
+    <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center">
+      <span class="pill" id="pillData">данные —</span>
+      <span class="pill gold" id="pillScore">средний балл —</span>
+      <button class="btn sm" onclick="exportAll()">Экспорт данных</button>
+      <button class="btn sm" onclick="window.print()">Печать</button>
+    </div>
+  </div>
+
+  <section id="tab-overview"></section>
+  <section id="tab-items" class="hide"></section>
+  <section id="tab-comp" class="hide"></section>
+  <section id="tab-demand" class="hide"></section>
+  <section id="tab-photo" class="hide"></section>
+  <section id="tab-price" class="hide"></section>
+  <section id="tab-promo" class="hide"></section>
+  <section id="tab-plan" class="hide"></section>
+  <section id="tab-reviews" class="hide"></section>
+  <section id="tab-tools" class="hide"></section>
+  <section id="tab-method" class="hide"></section>
+</main>
+</div>
+
+<script src="data.js"></script>
+<script>
+/* ============ базовое ============ */
+const $ = (s,r=document)=>r.querySelector(s);
+const $$ = (s,r=document)=>[...r.querySelectorAll(s)];
+const fmt = n => (n===null||n===undefined||isNaN(n))?'—':Math.round(n).toLocaleString('ru-RU');
+const money = n => fmt(n)+' ₽';
+const esc = s => String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const KEY='mg_v1';
+let S = {status:{},views:{},contacts:{},plan:{},reviews:[],notes:{},promoBudget:15000};
+try{ S = Object.assign(S, JSON.parse(localStorage.getItem(KEY)||'{}')); }catch(e){}
+const save = ()=>localStorage.setItem(KEY,JSON.stringify(S));
+
+if(typeof DATA==='undefined'){
+  document.body.innerHTML='<div style="padding:40px;font:16px sans-serif;color:#fff">'+
+   'Не найден data.js. Запустите <b>python 04_скрипты/audit.py</b> в папке проекта.</div>';
+  throw new Error('no data');
+}
+
+/* ============ навигация ============ */
+const titles = {
+ overview:['Обзор проекта','Аудит 58 объявлений, рынок, конкуренты, план роста'],
+ items:['58 объявлений','Оценка, проблемы, новые заголовки и описания по каждому'],
+ comp:['Конкуренты','50 карточек: просмотры, цены, бренды, продвижение'],
+ demand:['Спрос и гео','Запросы, категории, города Московской области'],
+ photo:['Фото-тест','Стандарт съёмки, чек-лист кадров, A/B'],
+ price:['Цены и маржа','Ценовая лестница, маржинальность, расчёты'],
+ promo:['Продвижение','Бюджет, правила, план на неделю'],
+ plan:['План 14 дней','Что делать по дням и что это даёт'],
+ reviews:['Отзывы','Трекер отзывов и работа с репутацией'],
+ tools:['Инструменты','Генератор заголовков и описаний, калькуляторы, трекер'],
+ method:['Методика','Как считается балл и откуда цифры']
+};
+$$('#nav button').forEach(b=>b.onclick=()=>{
+  $$('#nav button').forEach(x=>x.classList.remove('on'));
+  b.classList.add('on');
+  const t=b.dataset.tab;
+  $$('main section').forEach(s=>s.classList.add('hide'));
+  $('#tab-'+t).classList.remove('hide');
+  $('#pageTitle').textContent=titles[t][0];
+  $('#pageSub').textContent=titles[t][1];
+  window.scrollTo({top:0});
+});
+
+/* ============ общие компоненты ============ */
+function kpi(label,value,note,cls){
+  return `<div class="card"><h4>${label}</h4><div class="kpi">${value}</div>
+  <div class="delta">${note||''}</div>${cls?`<div class="bar ${cls}"><i style="width:100%"></i></div>`:''}</div>`;
+}
+function rowbar(label,value,max,cls=''){
+  const w = max? Math.max(2,Math.min(100,value/max*100)) : 0;
+  return `<div class="rowbar"><div class="lb" title="${esc(label)}">${esc(label)}</div>
+  <div class="tr"><i class="${cls}" style="width:${w}%"></i></div>
+  <div class="vl">${fmt(value)}</div></div>`;
+}
+function donut(parts,center){
+  const total = parts.reduce((a,b)=>a+b.v,0)||1;
+  let off=0, segs='';
+  const R=54,C=2*Math.PI*R;
+  parts.forEach(p=>{
+    const len=p.v/total*C;
+    segs+=`<circle r="${R}" cx="66" cy="66" fill="none" stroke="${p.c}" stroke-width="16"
+      stroke-dasharray="${len} ${C-len}" stroke-dashoffset="${-off}" transform="rotate(-90 66 66)"/>`;
+    off+=len;
+  });
+  return `<div class="donut"><svg width="132" height="132" viewBox="0 0 132 132">${segs}
+   <text x="66" y="63" text-anchor="middle" fill="#e8ecf2" font-size="22" font-weight="700">${center[0]}</text>
+   <text x="66" y="82" text-anchor="middle" fill="#93a0b4" font-size="10">${center[1]}</text></svg>
+   <div class="legend">${parts.map(p=>`<div><b style="color:${p.c}">■</b> ${p.n} — <b>${p.v}</b> (${Math.round(p.v/total*100)}%)</div>`).join('')}</div></div>`;
+}
+function table(head,rows,cls=''){
+  return `<div class="scroll"><table class="${cls}"><thead><tr>${head.map(h=>`<th>${h}</th>`).join('')}</tr></thead>
+  <tbody>${rows.map(r=>`<tr>${r.map(c=>`<td>${c}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
+}
+
+/* ============ ОБЗОР ============ */
+function renderOverview(){
+  const s=DATA.summary, m=DATA.market;
+  const grades=[{n:'A 85+',v:s.grades.A,c:'#4ade80'},{n:'B 70–84',v:s.grades.B,c:'#63a9ff'},
+                {n:'C 55–69',v:s.grades.C,c:'#f0c05a'},{n:'D <55',v:s.grades.D,c:'#f87171'}];
+  const blocks=DATA.blocks.map(b=>`<div class="rowbar"><div class="lb">${esc(b.name)}</div>
+    <div class="tr"><i style="width:${b.pct}%;background:${b.pct>70?'#4ade80':b.pct>50?'#f0c05a':'#f87171'}"></i></div>
+    <div class="vl">${b.avg}/${b.weight}</div></div>`).join('');
+  const cityMax=Math.max(...DATA.cities.map(c=>+c['Уровень спроса']||0));
+  const cities=DATA.cities.filter(c=>c['Объявлений']).sort((a,b)=>b['Уровень спроса']-a['Уровень спроса'])
+    .map(c=>rowbar(c['Город']+' · '+fmt(c['Объявлений'])+' объявл.',+c['Уровень спроса'],cityMax)).join('');
+  const risks=DATA.risks.map(r=>`<tr><td><span class="tag ${r.level==='Критический'?'r':r.level==='Высокий'?'y':'b'}">${r.level}</span></td>
+    <td><b>${esc(r.risk)}</b><div class="hint">${esc(r.fact)}</div></td><td>${esc(r.fix)}</td></tr>`).join('');
+
+  $('#tab-overview').innerHTML = `
+  <div class="grid g4">
+    ${kpi('Средний балл каталога', s.avg_score+'<small>/100</small>', 'готовы к публикации: '+s.ready+' из 58')}
+    ${kpi('Без фото', s.no_photo+'<small>из 58</small>', Math.round(s.no_photo/58*100)+'% каталога не видно в галерее', 'r')}
+    ${kpi('Одна цена', s.one_price_share+'<small>%</small>', s.one_price+' ₽ у большинства объявлений', 'r')}
+    ${kpi('Дублей в текстах', s.desc_dupe+'<small>из 58</small>', 'склейка карточек Авито', 'r')}
+  </div>
+
+  <h2>Готовность каталога</h2>
+  <div class="grid g2">
+    <div class="card"><h4>Классы объявлений</h4>${donut(grades,['58','объявлений'])}</div>
+    <div class="card"><h4>Блоки — % от максимума</h4>${blocks}
+      <div class="hint" style="margin-top:8px">Заголовки 17/25 · Описания 10/25 · Фото 13/20 · Цены 3/15 · Заполнение 12/15</div>
+    </div>
+  </div>
+
+  <h2>Что это даёт в деньгах</h2>
+  <div class="grid g4">
+    ${kpi('Просмотры сейчас', fmt(s.baseline_views), 'при средней выдаче 72 просмотра на объявление')}
+    ${kpi('Цель после правок', fmt(s.target_views), '×3 к показу — реальный ориентир, не обещание')}
+    ${kpi('Контакты', s.baseline_contacts+' → <b style="color:#4ade80">'+s.target_contacts+'</b>', 'конверсия рынка '+m.cr_market+'%')}
+    ${kpi('Прибыль', money(s.profit_median)+'<small>/шт</small>', '10 продаж ≈ '+money(s.profit_10sales))}
+  </div>
+  <div class="note" style="margin-top:12px">Модель: рынок Балашихи — 10 579 объявлений, 756 445 просмотров, 17 506 контактов за месяц
+   → <b>2,31% конверсия просмотр→контакт</b> и 72 просмотра на объявление. Цель ×3 — за счёт фото, заголовков, ценовой лестницы и гео.
+   Это расчёт, а не гарантия: первые реальные цифры появятся через 7 дней после публикации.</div>
+
+  <h2>Риски и что делать</h2>
+  ${table(['Уровень','Риск','Решение'],[DATA.risks.map(r=>[`<span class="tag ${r.level==='Критический'?'r':r.level==='Высокий'?'y':'b'}">${r.level}</span>`,
+     `<b>${esc(r.risk)}</b><div class="hint">${esc(r.fact)}</div>`,esc(r.fix)])].flat())}
+
+  <h2>Кластеры дублей (каннибализация)</h2>
+  <div class="note warn">${s.cluster_items} объявлений входят в ${s.clusters.length} кластеров почти одинаковых товаров.
+   Если объединить их в одну карточку с выбором размера — освобождается <b>${s.cluster_savings}</b> слотов под новые модели.</div>
+  <div style="margin-top:10px">${table(['Тип | цвет | сезон | фичи | размер','Карточек','ID'],
+    s.clusters.map(c=>[esc(c.key),'<b>'+c.count+'</b>',c.ids.join(', ')]))}</div>
+
+  <h2>Гео: где спрос выше</h2>
+  <div class="grid g2">
+    <div class="card"><h4>Уровень спроса (контакты ÷ объявления)</h4>${cities}
+      <div class="hint" style="margin-top:8px">Королёв — 3,12 против 1,33 в Балашихе: в 2,3 раза больше контактов на объявление.</div></div>
+    <div class="card"><h4>Сводка рынка</h4>
+      <div class="stat-line"><span>Объявлений в категории (МО)</span><b>${fmt(m.ads_total)}</b></div>
+      <div class="stat-line"><span>Контактов за месяц</span><b>${fmt(m.contacts_month)}</b></div>
+      <div class="stat-line"><span>Просмотров за месяц</span><b>${fmt(m.views_month)}</b></div>
+      <div class="stat-line"><span>Медиана цены конкурентов</span><b>${money(m.median_price)}</b></div>
+      <div class="stat-line"><span>Конкуренты с платным продвижением</span><b>${m.promoted_share}%</b></div>
+      <div class="stat-line"><span>Конкуренты с брендом в заголовке</span><b>${m.brand_share}%</b></div>
+    </div>
+  </div>
+
+  <h2>15 объявлений, с которых начинать</h2>
+  <div class="hint">Сортировка по баллу: сверху — самые слабые.</div>
+  ${table(['ID','Заголовок','Балл','Класс','Главная проблема'],
+    DATA.items.slice().sort((a,b)=>a.total-b.total).slice(0,15).map(x=>[
+      `<a href="#" onclick="openItem('${x.id}');return false">${x.id}</a>`,
+      esc(x.title), '<b>'+x.total+'</b>', `<span class="badge b${x.grade}">${x.grade}</span>`,
+      '<span class="hint">'+esc(x.issues[0]||'—')+'</span>']))}
+  `;
+  $('#pillData').textContent='данные: '+DATA.summary.generated;
+  $('#pillScore').textContent='средний балл: '+DATA.summary.avg_score;
+  $('#genDate').textContent=DATA.summary.generated;
+}
+
+/* ============ 58 ОБЪЯВЛЕНИЙ ============ */
+let fGrade='all', fPhoto='all', fSort='score', fQuery='';
+function renderItems(){
+  const el=$('#tab-items');
+  el.innerHTML=`
+  <div class="toolbar">
+    <input id="q" placeholder="Поиск по ID, заголовку, цвету…" value="${esc(fQuery)}" style="min-width:240px">
+    <select id="fg"><option value="all">Все классы</option>
+      ${['A','B','C','D'].map(g=>`<option value="${g}" ${fGrade===g?'selected':''}>Класс ${g}</option>`).join('')}</select>
+    <select id="fp"><option value="all">Фото: все</option>
+      <option value="no" ${fPhoto==='no'?'selected':''}>Без фото</option>
+      <option value="ok" ${fPhoto==='ok'?'selected':''}>8+ фото</option></select>
+    <select id="fs">
+      <option value="score" ${fSort==='score'?'selected':''}>Сортировка: по баллу ↑</option>
+      <option value="score2" ${fSort==='score2'?'selected':''}>по баллу ↓</option>
+      <option value="id" ${fSort==='id'?'selected':''}>по ID</option>
+      <option value="price" ${fSort==='price'?'selected':''}>по цене</option>
+    </select>
+    <span class="hint" id="cnt"></span>
+    <button class="btn sm" onclick="exportCsv()">CSV</button>
+  </div>
+  <div id="itemsBody"></div>`;
+  $('#q').oninput=e=>{fQuery=e.target.value;drawItems()};
+  $('#fg').onchange=e=>{fGrade=e.target.value;drawItems()};
+  $('#fp').onchange=e=>{fPhoto=e.target.value;drawItems()};
+  $('#fs').onchange=e=>{fSort=e.target.value;drawItems()};
+  drawItems();
+}
+function drawItems(){
+  let arr=DATA.items.filter(x=>{
+    if(fGrade!=='all'&&x.grade!==fGrade) return false;
+    if(fPhoto==='no'&&x.photos!==0) return false;
+    if(fPhoto==='ok'&&x.photos<8) return false;
+    if(fQuery){const q=fQuery.toLowerCase();
+      if(!(x.id+' '+x.title+' '+x.color+' '+x.subtype).toLowerCase().includes(q)) return false;}
+    return true;
+  });
+  arr.sort((a,b)=> fSort==='score'?a.total-b.total : fSort==='score2'?b.total-a.total
+    : fSort==='price'?a.price-b.price : a.id.localeCompare(b.id));
+  $('#cnt').textContent=arr.length+' из 58';
+  $('#itemsBody').innerHTML=table(['ID','Заголовок','Цена → рек.','Фото','Балл','Класс','Статус',''],
+    arr.map(x=>{
+      const st=S.status[x.id]||{};
+      const done=['photo','title','desc','price','pub'].filter(k=>st[k]).length;
+      return [
+      `<a href="#" onclick="openItem('${x.id}');return false"><b>${x.id}</b></a>`,
+      `<div>${esc(x.title)}</div><div class="hint">${esc(x.color)} · ${esc(x.subtype)} · ${esc(x.size.split(' (')[0])}</div>`,
+      `<span class="hint">${money(x.price)}</span><br><b>${money(x.rec_price)}</b>`,
+      x.photos? x.photos : '<span class="tag r">0</span>',
+      `<b>${x.total}</b>`, `<span class="badge b${x.grade}">${x.grade}</span>`,
+      `<span class="tag ${done===5?'g':done?'y':''}">${done}/5</span>`,
+      `<button class="btn sm" onclick="openItem('${x.id}')">Открыть</button>`];
+    }));
+}
+function openItem(id){
+  const x=DATA.items.find(i=>i.id===id); if(!x) return;
+  const st=S.status[id]||{};
+  const det=[
+    ['photo','Фото 8–10 шт.'],['title','Заголовок заменён'],['desc','Описание заменено'],
+    ['price','Цена выставлена'],['pub','Опубликовано']
+  ].map(([k,n])=>`<div class="chk"><input type="checkbox" id="ck_${k}" ${st[k]?'checked':''}
+      onchange="setStatus('${id}','${k}',this.checked)"><label for="ck_${k}">${n}</label></div>`).join('');
+  const issues=x.issues.length?x.issues.map(i=>`<li>${esc(i)}</li>`).join(''):'<li>Проблем не найдено</li>';
+  const acts=x.actions.map(a=>`<li>${esc(a)}</li>`).join('');
+  const scores=Object.entries({'Заголовок':[x.scores.title,25],'Описание':[x.scores.desc,25],
+    'Фото':[x.scores.photo,20],'Цена':[x.scores.price,15],'Заполнение':[x.scores.fill,15]})
+    .map(([n,[v,mx]])=>rowbar(n,v,mx)).join('');
+  const modal=document.createElement('div');
+  modal.className='modal'; modal.onclick=e=>{if(e.target===modal)modal.remove()};
+  modal.innerHTML=`<div class="box">
+    <div style="display:flex;justify-content:space-between;gap:12px;align-items:flex-start">
+      <div><h2 style="margin:0 0 4px">${x.id} <span class="badge b${x.grade}">${x.grade} · ${x.total}/100</span></h2>
+      <div class="hint">${esc(x.subtype)} · ${esc(x.color)} · ${esc(x.size)} · ${esc(x.city)} · фото: ${x.photos}</div></div>
+      <button class="btn" onclick="this.closest('.modal').remove()">Закрыть</button>
+    </div>
+    <div class="grid g2" style="margin-top:14px">
+      <div class="card"><h4>Баллы по блокам</h4>${scores}</div>
+      <div class="card"><h4>Экономика</h4>
+        <div class="stat-line"><span>Закупка</span><b>${x.econ.purchase?money(x.econ.purchase):'—'}</b></div>
+        <div class="stat-line"><span>Цена сейчас</span><b>${money(x.price)}</b></div>
+        <div class="stat-line"><span>Цена рекомендуемая</span><b>${money(x.rec_price)}</b></div>
+        <div class="stat-line"><span>Маржа сейчас / после</span><b>${x.econ.margin_now??'—'}% → ${x.econ.margin_rec??'—'}%</b></div>
+        <div class="stat-line"><span>Прибыль с продажи</span><b>${x.econ.profit_rec?money(x.econ.profit_rec):'—'}</b></div>
+        ${x.econ.link?`<div style="margin-top:8px"><a href="${x.econ.link}" target="_blank">Поставщик ↗</a></div>`:''}
+      </div>
+    </div>
+    <h3>Проблемы</h3><ul class="clean">${issues}</ul>
+    <h3>Что делать</h3><ul class="clean">${acts}</ul>
+    <div class="det"><h5>Новый заголовок (≤50 симв.)</h5>
+      <div class="mono" id="mt">${esc(x.rec_title)}</div>
+      <div class="hint">${x.rec_title.length} символов</div>
+      <button class="btn sm" onclick="copyText(document.getElementById('mt').innerText)">Скопировать</button></div>
+    <div class="det"><h5>Новое описание</h5>
+      <div class="mono" id="md">${esc(x.rec_desc)}</div>
+      <button class="btn sm" onclick="copyText(document.getElementById('md').innerText)">Скопировать</button></div>
+    <h3>Статус работы</h3>${det}
+    <div style="margin-top:12px"><label>Заметка</label>
+      <textarea id="note_${id}" rows="2" placeholder="что сделано / что осталось">${esc(S.notes[id]||'')}</textarea>
+      <button class="btn sm" style="margin-top:6px" onclick="saveNote('${id}')">Сохранить заметку</button></div>
+  </div>`;
+  document.body.appendChild(modal);
+}
+function setStatus(id,k,v){S.status[id]=S.status[id]||{};S.status[id][k]=v;save();drawItems();}
+function saveNote(id){S.notes[id]=$('#note_'+id).value;save();}
+function copyText(t){navigator.clipboard.writeText(t).then(()=>toast('Скопировано'));}
+function toast(msg){
+  const d=document.createElement('div');
+  d.textContent=msg;
+  d.style.cssText='position:fixed;bottom:24px;left:50%;transform:translateX(-50%);background:#f0c05a;color:#221b06;padding:10px 18px;border-radius:10px;font-weight:700;z-index:99';
+  document.body.appendChild(d); setTimeout(()=>d.remove(),1400);
+}
+function exportCsv(){
+  const head=['ID','Заголовок','Цена','Цена рек.','Фото','Балл','Класс','Новый заголовок','Проблемы','Действия'];
+  const rows=DATA.items.map(x=>[x.id,x.title,x.price,x.rec_price,x.photos,x.total,x.grade,
+    x.rec_title,x.issues.join(' | '),x.actions.join(' | ')]);
+  const csv=[head,...rows].map(r=>r.map(c=>'"'+String(c).replace(/"/g,'""')+'"').join(';')).join('\r\n');
+  download('audit_58.csv','\ufeff'+csv);
+}
+function download(name,text,type='text/plain'){
+  const b=new Blob([text],{type:type+';charset=utf-8'});
+  const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=name;a.click();
+}
+function exportAll(){
+  download('muzhskoy_garderob_dannye.json',JSON.stringify({state:S,audit:DATA},null,1),'application/json');
+}
+
+/* ============ КОНКУРЕНТЫ ============ */
+function renderComp(){
+  const c=DATA.competitors;
+  const maxV=Math.max(...c.map(x=>x.views));
+  const hist={};
+  c.forEach(x=>{const b=Math.floor(x.price/1000)*1000; hist[b]=(hist[b]||0)+1;});
+  const hMax=Math.max(...Object.values(hist));
+  const histRows=Object.keys(hist).sort((a,b)=>a-b).map(b=>rowbar(b+'–'+(+b+999)+' ₽',hist[b],hMax)).join('');
+  const top=c.slice(0,10).map(x=>rowbar(x.brand+' · '+x.title.slice(0,38),x.views,maxV)).join('');
+  const avgRating=(c.filter(x=>x.reviews>0).reduce((a,x)=>a+x.rating,0)/Math.max(1,c.filter(x=>x.reviews>0).length));
+  $('#tab-comp').innerHTML=`
+  <div class="grid g4">
+    ${kpi('Конкурентов в выборке','50','топ выдачи по зимним курткам')}
+    ${kpi('С продвижением',DATA.market.promoted_share+'<small>%</small>','30 из 50 платят за показы')}
+    ${kpi('Медиана цены',money(DATA.market.median_price),'у нас '+DATA.summary.one_price_share+'% каталога в этой цене')}
+    ${kpi('Медиана просмотров',fmt(DATA.market.median_views_top50),'в топ-выборке')}
+  </div>
+  <h2>ТОП-10 по просмотрам</h2>
+  <div class="card">${top}
+    <div class="hint" style="margin-top:8px">Все лидеры — с брендом в заголовке (Zara type, Canada Goose, Nike, CP Company) и платным продвижением.</div></div>
+  <h2>Распределение цен конкурентов</h2>
+  <div class="card">${histRows}
+    <div class="hint" style="margin-top:8px">Наша цена 4 540 ₽ — ровно в самой плотной группе. Нужны точки входа ниже 4 190 и выше 5 390.</div></div>
+  <h2>Все 50 конкурентов</h2>
+  <div class="toolbar"><input id="cq" placeholder="Поиск: бренд, заголовок, продавец" style="min-width:260px"></div>
+  <div id="compTable"></div>`;
+  const draw=()=>{
+    const q=($('#cq').value||'').toLowerCase();
+    const rows=c.filter(x=>!q||(x.brand+' '+x.title+' '+x.seller).toLowerCase().includes(q))
+      .map(x=>[fmt(x.views),money(x.price),esc(x.brand),esc(x.title),esc(x.seller),
+        esc(x.rating),x.promoted?'<span class="tag g">да</span>':'<span class="tag">нет</span>',x.photos,
+        x.url?`<a href="${x.url}" target="_blank">открыть ↗</a>`:'']);
+    $('#compTable').innerHTML=table(['Просмотры','Цена','Бренд','Заголовок','Продавец','Рейтинг','Продвинуто','Фото',''],rows);
+  };
+  $('#cq').oninput=draw; draw();
+}
+
+/* ============ СПРОС И ГЕО ============ */
+function renderDemand(){
+  const q=DATA.queries||[];
+  const cat={};
+  q.forEach(x=>{cat[x.cat]=(cat[x.cat]||0)+(x.demand||0)});
+  const catMax=Math.max(...Object.values(cat));
+  const catRows=Object.entries(cat).sort((a,b)=>b[1]-a[1]).slice(0,8)
+    .map(([k,v])=>rowbar(k,v,catMax)).join('');
+  const dMax=Math.max(...DATA.demand.map(d=>d.ads));
+  const dRows=DATA.demand.map(d=>rowbar(d.name+' · уровень '+d.level,d.ads,dMax)).join('');
+  const cityMax=Math.max(...DATA.cities.map(c=>+c['Уровень спроса']||0));
+  const cityRows=DATA.cities.filter(c=>c['Объявлений']).sort((a,b)=>b['Уровень спроса']-a['Уровень спроса'])
+    .map(c=>`<tr><td><b>${esc(c['Город'])}</b></td><td class="num">${c['Уровень спроса']}</td>
+      <td class="num">${fmt(c['Объявлений'])}</td><td class="num">${fmt(c['Контактов'])}</td>
+      <td class="num">${fmt(c['Просмотров'])}</td><td class="num">${c['Просмотров на объявление']}</td>
+      <td><div class="bar" style="margin:0"><i style="width:${(+c['Уровень спроса']/cityMax*100).toFixed(0)}%"></i></div></td></tr>`).join('');
+  const qRows=(q||[]).slice(0,30).map(x=>[x.n,esc(x.query),esc(x.cat),fmt(x.demand),fmt(x.exact),
+    x.avito_demand?fmt(x.avito_demand):'—', x.share?x.share+'%':'—']);
+
+  $('#tab-demand').innerHTML=`
+  <div class="grid g4">
+    ${kpi('Запросов в анализе','60','Яндекс Wordstat, 30 дней')}
+    ${kpi('«Мужская куртка»',fmt(171652),'показов в месяц', 'g')}
+    ${kpi('Лучший город','Королёв','уровень спроса 3,12', 'g')}
+    ${kpi('Наш город','Балашиха','уровень 1,33 — ниже среднего', 'r')}
+  </div>
+  <h2>Категории: объявления и спрос</h2>
+  <div class="grid g2">
+    <div class="card"><h4>Объявлений в категории (Балашиха)</h4>${dRows}</div>
+    <div class="card"><h4>Спрос по группам запросов (Wordstat)</h4>${catRows}</div>
+  </div>
+  <h2>Города Московской области</h2>
+  <div class="scroll"><table><thead><tr>
+    <th>Город</th><th class="num">Уровень спроса</th><th class="num">Объявлений</th><th class="num">Контактов</th>
+    <th class="num">Просмотров</th><th class="num">Просм./объявл.</th><th style="width:120px"></th></tr></thead>
+    <tbody>${cityRows}</tbody></table></div>
+  <div class="note ok" style="margin-top:12px">План гео: 40 объявлений держим в Балашихе, 10 — тест в Королёве,
+    по 4 — в Люберцах и Мытищах. В новый город — только те модели, которых там нет, иначе Авито снимет дубль.</div>
+  <h2>ТОП-30 запросов</h2>
+  ${table(['#','Запрос','Категория','Спрос 30 дн.','Точный','Авито','Доля «авито»'],qRows)}`;
+}
+
+/* ============ ФОТО ============ */
+const SHOTS=[
+ 'Главное фото: вещь на светлом фоне, целиком, ровно, без заломов',
+ 'Спина целиком — видно длину и силуэт',
+ 'Капюшон: поднят и опущен',
+ 'Манжеты и резинка — крупно',
+ 'Молния и бегунок — крупно',
+ 'Подкладка и внутренние карманы',
+ 'Бирка, состав, размер — читаемо',
+ 'На человеке: рост 175–185, обычная посадка',
+ 'Замеры: сантиметр на груди и по длине',
+ 'Деталь ткани в макро — фактура и плотность'
+];
+function renderPhoto(){
+  const noPhoto=DATA.items.filter(x=>!x.photos);
+  const ok=DATA.items.filter(x=>x.photos>=8);
+  $('#tab-photo').innerHTML=`
+  <div class="grid g4">
+    ${kpi('С фото 8–10',ok.length+'<small>из 58</small>','эталон',ok.length?'g':'r')}
+    ${kpi('Без фото',noPhoto.length+'<small>из 58</small>','не показываются в галерее','r')}
+    ${kpi('Стандарт','10 кадров','на каждое объявление')}
+    ${kpi('Формат','3:4','900×1200 px, светлый фон')}
+  </div>
+  <h2>Стандарт съёмки</h2>
+  <div class="grid g2">
+    <div class="card"><h4>10 обязательных кадров</h4>
+      ${SHOTS.map((s,i)=>`<div class="chk"><span class="tag">${i+1}</span><label>${esc(s)}</label></div>`).join('')}
+    </div>
+    <div class="card"><h4>Правила, которые дают CTR</h4>
+      <ul class="clean">
+        <li><b>Главное фото — вещь целиком</b>, а не кадр из каталога поставщика: Авито режет картинки с чужими логотипами.</li>
+        <li><b>Один фон на все 58</b> — аккаунт выглядит как магазин, а не как барахолка.</li>
+        <li><b>Свет:</b> окно + белый лист/простыня, без жёлтых ламп и вспышки в упор.</li>
+        <li><b>На человеке</b> — минимум один кадр: доверие и понятная посадка.</li>
+        <li><b>Замеры сантиметром</b> — снимает половину вопросов в чате.</li>
+        <li><b>Не коллажи и не текст на фото</b> — Авито понижает такие объявления.</li>
+        <li><b>Уникальные фото для каждого объявления</b>: одинаковые картинки в разных карточках склеиваются.</li>
+      </ul></div>
+  </div>
+  <h2>Фото-тест: что менять и как мерить</h2>
+  <div class="split">
+    <div class="card"><h4>План A/B (2 недели)</h4>
+      <ul class="clean">
+        <li>10 объявлений с самым низким CTR → меняем только главное фото.</li>
+        <li>Через 7 дней сравниваем просмотры и контакты с контрольной группой (10 объявлений без изменений).</li>
+        <li>Победивший стиль главного фото раскатываем на весь каталог.</li>
+        <li>Второй тест — кадр «на человеке» против «на вешалке».</li>
+      </ul>
+      <div class="note" style="margin-top:10px">Метрики вносим во вкладке «Инструменты → Трекер»: просмотры, контакты, CTR = контакты ÷ просмотры.</div>
+    </div>
+    <div class="card"><h4>Чек-лист перед публикацией</h4>
+      <div class="chk"><input type="checkbox"><label>10 фото, все свои, без логотипов</label></div>
+      <div class="chk"><input type="checkbox"><label>Главное фото — вещь целиком на светлом фоне</label></div>
+      <div class="chk"><input type="checkbox"><label>Есть кадр на человеке</label></div>
+      <div class="chk"><input type="checkbox"><label>Есть фото замеров сантиметром</label></div>
+      <div class="chk"><input type="checkbox"><label>Нет коллажей, рамок и текста</label></div>
+      <div class="chk"><input type="checkbox"><label>Фото не повторяют другие объявления</label></div>
+    </div>
+  </div>
+  <h2>Где нет фото</h2>
+  ${table(['ID','Заголовок','Цена','Действие'],noPhoto.map(x=>[
+    `<a href="#" onclick="openItem('${x.id}');return false">${x.id}</a>`,esc(x.title),money(x.price),
+    'Снять 10 кадров и добавить']).concat(ok.length?[]:[]))}
+  <div class="hint" style="margin-top:8px">Всего без фото: ${noPhoto.length}. С этого начинается любой рост показов.</div>`;
+}
+
+/* ============ ЦЕНЫ ============ */
+function renderPrice(){
+  const items=DATA.items;
+  const groups={};
+  items.forEach(x=>{groups[x.price_group]=(groups[x.price_group]||0)+1});
+  const ladder=table(['Группа','Объявлений','Цены','Задача'],[
+    ['Локомотив',groups['локомотив']||0,'4 090–4 290 ₽','Дешёвый вход, больше всего просмотров и контактов'],
+    ['Основной',groups['основной']||0,'4 490–4 890 ₽','Основная масса, медиана рынка'],
+    ['Премиум',groups['премиум']||0,'5 390–6 990 ₽','Длинные пуховики, дорогая закупка, максимальная маржа']]);
+  const rows=items.map(x=>[`<a href="#" onclick="openItem('${x.id}');return false">${x.id}</a>`,
+    esc(x.title),money(x.price),money(x.rec_price),
+    x.econ.purchase?money(x.econ.purchase):'—',
+    (x.econ.margin_now??'—')+'%',(x.econ.margin_rec??'—')+'%',
+    x.econ.profit_rec?money(x.econ.profit_rec):'—']);
+  $('#tab-price').innerHTML=`
+  <div class="grid g4">
+    ${kpi('Медиана рынка',money(DATA.market.median_price),'50 конкурентов')}
+    ${kpi('Средняя у конкурентов',money(DATA.market.avg_price),'разброс 2 995–9 000 ₽')}
+    ${kpi('Наша маржа',DATA.summary.profit_median?money(DATA.summary.profit_median):'—','медианная прибыль с продажи')}
+    ${kpi('10 продаж',money(DATA.summary.profit_10sales),'цель месяца по прибыли')}
+  </div>
+  <h2>Ценовая лестница</h2>
+  ${ladder}
+  <div class="note" style="margin-top:10px">Сейчас ${DATA.summary.one_price_share}% каталога стоит ${money(DATA.summary.one_price)} —
+    это одна и та же точка входа, покупателю не из чего выбирать, а Авито видит 49 почти одинаковых карточек.
+    Лестница даёт три разных входа в фильтрах по цене и защищает маржу 34%+.</div>
+  <h2>Калькулятор маржи</h2>
+  <div class="grid g3">
+    <div class="card"><label>Закупка, ₽</label><input id="cp" type="number" value="2800" oninput="calcMargin()"></div>
+    <div class="card"><label>Цена продажи, ₽</label><input id="cs" type="number" value="4540" oninput="calcMargin()"></div>
+    <div class="card"><h4>Результат</h4><div id="cm" style="font-size:15px"></div></div>
+  </div>
+  <h2>Все позиции: закупка, цена, маржа</h2>
+  ${table(['ID','Товар','Цена','Рекоменд.','Закупка','Маржа','Маржа рек.','Прибыль'],rows)}`;
+  calcMargin();
+}
+function calcMargin(){
+  const p=+$('#cp').value||0, s=+$('#cs').value||0;
+  if(!s){$('#cm').innerHTML='—';return;}
+  const profit=s-p, m=profit/s*100;
+  const minPrice=Math.ceil(p/0.66/100)*100-10;
+  $('#cm').innerHTML=`<div class="stat-line"><span>Прибыль</span><b>${money(profit)}</b></div>
+    <div class="stat-line"><span>Маржа</span><b style="color:${m<30?'#f87171':m<35?'#f0c05a':'#4ade80'}">${m.toFixed(1)}%</b></div>
+    <div class="stat-line"><span>Мин. цена при марже 34%</span><b>${money(minPrice)}</b></div>
+    <div class="hint" style="margin-top:6px">10 продаж по этой цене = ${money(profit*10)}</div>`;
+}
+
+/* ============ ПРОДВИЖЕНИЕ ============ */
+function renderPromo(){
+  const b=S.promoBudget||15000;
+  const days=30, perDay=Math.round(b/days);
+  const clicks=Math.round(b/12), contacts=Math.round(clicks*0.09);
+  $('#tab-promo').innerHTML=`
+  <div class="grid g4">
+    ${kpi('Конкурентов платят',DATA.market.promoted_share+'<small>%</small>','30 из 50 в топе')}
+    ${kpi('Наш бюджет',money(b),'меняется в поле ниже')}
+    ${kpi('В день',money(perDay),'ровный расход, без всплесков')}
+    ${kpi('Прогноз контактов',contacts,'при цене ~12 ₽ за переход')}
+  </div>
+  <div class="card" style="margin-top:14px"><label>Бюджет на продвижение в месяц, ₽</label>
+    <input type="number" value="${b}" style="max-width:260px" onchange="S.promoBudget=+this.value;save();renderPromo()">
+    <div class="hint" style="margin-top:6px">Прогноз — оценка по средней цене перехода. Реальные цены Авито зависят от категории и города.</div>
+  </div>
+  <h2>Как распределять</h2>
+  <div class="split">
+    <div class="card"><h4>Приоритет 1 — первые 7 дней</h4>
+      <ul class="clean">
+        <li>3 объявления-локомотива (цена 4 090–4 190) — продвижение на максимум.</li>
+        <li>Остальные 9 локомотивов — «Выделение» без дорогого топа.</li>
+        <li>Цель недели: 30+ контактов, первые 2–3 продажи, первые отзывы.</li>
+      </ul></div>
+    <div class="card"><h4>Приоритет 2 — после первых отзывов</h4>
+      <ul class="clean">
+        <li>Продвигать только то, что уже даёт контакты (CTR выше среднего).</li>
+        <li>Каждую неделю снимать продвижение с объявлений с 0 контактов.</li>
+        <li>Бюджет переливать в Королёв — там уровень спроса 3,12.</li>
+      </ul></div>
+  </div>
+  <h2>Недельный чек-лист</h2>
+  <div class="card">
+    ${['Проверить контакты по каждому объявлению','Снять продвижение с «мёртвых» карточек (0 контактов за 7 дней)',
+       'Перелить бюджет в 3 лучших по CTR','Добавить 2–3 новых объявления (свежие карточки получают буст)',
+       'Ответить на все сообщения (скорость ответа влияет на ранжирование)']
+      .map((t,i)=>`<div class="chk"><input type="checkbox" data-pk="promo${i}" onchange="setPlan(this)"
+        ${S.plan['promo'+i]?'checked':''}><label>${t}</label></div>`).join('')}
+  </div>
+  <h2>Правила, которые нельзя нарушать</h2>
+  <div class="note warn">
+   • Не копировать одно объявление в разные города — блокировка за дубль.<br>
+   • Не менять цену чаще 1 раза в сутки — сбрасывает историю показов.<br>
+   • Не удалять и не перепубликовывать карточку каждую неделю — Авито видит манипуляцию.<br>
+   • Не просить отзыв за деньги в открытом чате — только после продажи, лично.<br>
+   • Не ставить в заголовок чужие бренды без «type» — жалобы конкурентов и снятие.
+  </div>`;
+}
+
+/* ============ ПЛАН ============ */
+function renderPlan(){
+  const total=DATA.plan.length;
+  const done=DATA.plan.filter((p,i)=>S.plan['plan'+i]).length;
+  $('#tab-plan').innerHTML=`
+  <div class="grid g4">
+    ${kpi('Задач в плане',total,'14 дней до первых выводов')}
+    ${kpi('Выполнено',done+'<small>из '+total+'</small>',Math.round(done/total*100)+'%',done?'g':'')}
+    ${kpi('Первые продажи','день 5–7','12 локомотивов + продвижение')}
+    ${kpi('Пересборка аудита','каждые 2 дня','автоматически, скриптом')}
+  </div>
+  <div class="bar g" style="margin:14px 0 4px"><i style="width:${done/total*100}%"></i></div>
+  <div class="hint">Отметки сохраняются в браузере.</div>
+  <h2>План по дням</h2>
+  <div class="card" style="padding:6px 16px">
+  ${DATA.plan.map((p,i)=>`<div class="chk">
+    <input type="checkbox" data-pk="plan${i}" onchange="setPlan(this)" ${S.plan['plan'+i]?'checked':''}>
+    <label><b>${esc(p.day)}.</b> ${esc(p.task)}
+      <div class="hint">${esc(p.effect)} · ${esc(p.owner)}</div></label></div>`).join('')}
+  </div>`;
+}
+function setPlan(el){
+  S.plan[el.dataset.pk]=el.checked; save();
+  if(el.dataset.pk.startsWith('plan')) renderPlan();
+}
+
+/* ============ ОТЗЫВЫ ============ */
+function renderReviews(){
+  const rv=S.reviews||[];
+  const avg=rv.length?(rv.reduce((a,r)=>a+r.rating,0)/rv.length):0;
+  const target=20;
+  const rows=rv.slice().reverse().map(r=>[esc(r.date),esc(r.name),'★'.repeat(r.rating),esc(r.text||'')]);
+  $('#tab-reviews').innerHTML=`
+  <div class="grid g4">
+    ${kpi('Отзывов собрано',rv.length,'цель — 20 за первый месяц',rv.length?'g':'r')}
+    ${kpi('Средний рейтинг',avg?avg.toFixed(1):'—','у конкурентов 4,5–5,0')}
+    ${kpi('До цели',Math.max(0,target-rv.length),'отзывов осталось')}
+    ${kpi('Ответ в чате','< 15 мин','влияет на выдачу')}
+  </div>
+  <div class="bar g" style="margin:14px 0 4px"><i style="width:${Math.min(100,rv.length/target*100)}%"></i></div>
+  <div class="grid g2" style="margin-top:16px">
+    <div class="card"><h4>Добавить отзыв</h4>
+      <label>Дата</label><input id="rvDate" type="date" value="${new Date().toISOString().slice(0,10)}">
+      <label style="margin-top:8px">Покупатель</label><input id="rvName" placeholder="Имя или ник">
+      <label style="margin-top:8px">Оценка</label>
+      <select id="rvRate"><option value="5">5 — отлично</option><option value="4">4 — хорошо</option>
+        <option value="3">3 — нормально</option><option value="2">2 — плохо</option><option value="1">1 — ужасно</option></select>
+      <label style="margin-top:8px">Текст</label><textarea id="rvText" rows="2" placeholder="что написали"></textarea>
+      <button class="btn gold" style="margin-top:10px" onclick="addReview()">Сохранить отзыв</button>
+    </div>
+    <div class="card"><h4>Как просить отзыв (шаблон)</h4>
+      <div class="mono" id="rvt">Здравствуйте! Спасибо за покупку. Если куртка подошла — оставьте, пожалуйста, короткий отзыв в объявлении: это очень помогает небольшому магазину. Если что-то не так с размером — напишите, поменяю.</div>
+      <button class="btn sm" style="margin-top:8px" onclick="copyText(document.getElementById('rvt').innerText)">Скопировать</button>
+      <ul class="clean" style="margin-top:10px">
+        <li>Просить в день получения, пока эмоция свежая.</li>
+        <li>Первым 10 покупателям — бонус: скидка на следующую покупку.</li>
+        <li>Негатив разбирать в личке в тот же день, не в отзывах.</li>
+      </ul>
+    </div>
+  </div>
+  <h2>Журнал отзывов</h2>
+  ${rv.length?table(['Дата','Покупатель','Оценка','Текст'],rows):'<div class="note">Пока пусто. Первый отзыв — после первой продажи.</div>'}`;
+}
+function addReview(){
+  const r={date:$('#rvDate').value,name:$('#rvName').value||'—',rating:+$('#rvRate').value,text:$('#rvText').value};
+  S.reviews=S.reviews||[]; S.reviews.push(r); save(); renderReviews(); toast('Отзыв добавлен');
+}
+
+/* ============ ИНСТРУМЕНТЫ ============ */
+function renderTools(){
+  $('#tab-tools').innerHTML=`
+  <h2>Генератор заголовка и описания</h2>
+  <div class="card">
+    <div class="grid g4">
+      <div><label>Тип</label><select id="gType">
+        ${['Пуховик','Куртка','Бомбер','Жилет','Свитер','Толстовка'].map(t=>`<option>${t}</option>`).join('')}</select></div>
+      <div><label>Сезон</label><select id="gSeason"><option>зимний</option><option>демисезонный</option><option>тёплый</option></select></div>
+      <div><label>Фича</label><select id="gFeat"><option>с капюшоном</option><option>без капюшона</option>
+        <option>длина средняя</option><option>длина короткая</option></select></div>
+      <div><label>Цвет</label><input id="gColor" value="чёрный"></div>
+      <div><label>Размеры</label><input id="gSize" value="46-48-50-52-54-56"></div>
+      <div><label>Артикул</label><input id="gArt" placeholder="134057"></div>
+      <div style="display:flex;align-items:flex-end"><button class="btn gold" style="width:100%" onclick="genText()">Сгенерировать</button></div>
+    </div>
+    <div style="margin-top:12px"><label>Заголовок (счётчик ≤50)</label>
+      <div class="mono" id="gTitle" style="padding:10px;background:#10141a;border:1px solid #2a303b;border-radius:8px">—</div>
+      <div class="hint" id="gLen"></div>
+      <button class="btn sm" style="margin-top:6px" onclick="copyText(document.getElementById('gTitle').innerText)">Скопировать заголовок</button>
+    </div>
+    <div style="margin-top:12px"><label>Описание</label>
+      <div class="mono" id="gDesc" style="padding:10px;background:#10141a;border:1px solid #2a303b;border-radius:8px">—</div>
+      <button class="btn sm" style="margin-top:6px" onclick="copyText(document.getElementById('gDesc').innerText)">Скопировать описание</button>
+    </div>
+  </div>
+
+  <h2>Трекер: просмотры и контакты</h2>
+  <div class="card">
+    <div class="hint" style="margin-bottom:8px">Вносите цифры из Авито раз в 2 дня — дашборд считает CTR и показывает, какие объявления работают.</div>
+    <div class="toolbar"><button class="btn sm" onclick="renderTracker()">Обновить расчёт</button>
+      <button class="btn sm" onclick="exportTracker()">Экспорт CSV</button>
+      <span class="hint" id="trSum"></span></div>
+    <div id="tracker"></div>
+  </div>
+
+  <h2>Шаблоны ответов в чат</h2>
+  <div class="card">
+    ${[['Размер','Напишите, пожалуйста, рост и вес — подберу размер. Замеры этой модели: полуобхват груди 57 см, длина по спине 70 см.'],
+       ['Наличие','Да, в наличии. Цвет и размер есть. Могу прислать живые фото и видео этой вещи — скинуть?'],
+       ['Доставка','Отправка в день заказа. По Балашихе и Железнодорожному — привезу, по Москве и МО — доставка, по России — отправлю.'],
+       ['Торг','Цена уже с учётом примерки и возврата 14 дней. Могу предложить другую модель дешевле, если размер не критичен.'],
+       ['Спасибо','Спасибо за заказ! Отправлю сегодня и пришлю трек. Если не подойдёт — 14 дней на возврат, поменяю размер.']]
+      .map(([t,x],i)=>`<div class="chk"><div style="flex:1"><b>${t}</b>
+        <div class="mono" id="tpl${i}" style="margin-top:4px">${esc(x)}</div></div>
+        <button class="copy" onclick="copyText(document.getElementById('tpl${i}').innerText)">копировать</button></div>`).join('')}
+  </div>
+
+  <h2>Данные</h2>
+  <div class="card">
+    <div class="toolbar">
+      <button class="btn" onclick="exportAll()">Экспорт JSON (аудит + отметки)</button>
+      <button class="btn" onclick="exportCsv()">Экспорт CSV 58 объявлений</button>
+      <button class="btn" onclick="exportTracker()">Экспорт трекера</button>
+      <button class="btn" onclick="if(confirm('Сбросить все отметки, отзывы и цифры?')){localStorage.removeItem('mg_v1');location.reload()}">Сбросить отметки</button>
+    </div>
+    <div class="hint">Отметки, заметки, отзывы и цифры хранятся в этом браузере (localStorage). Экспорт — чтобы не потерять.</div>
+  </div>`;
+  renderTracker();
+  genText();
+}
+function genText(){
+  const t=$('#gType').value, fem=['Куртка','Толстовка'].includes(t);
+  const seasonRaw=$('#gSeason').value;
+  const season=fem?({ 'зимний':'зимняя','демисезонный':'демисезонная','тёплый':'тёплая'}[seasonRaw]):seasonRaw;
+  const feat=$('#gFeat').value, color=$('#gColor').value.trim()||'чёрный';
+  const size=($('#gSize').value||'').trim(), art=$('#gArt').value.trim();
+  const gender=fem?'мужская':'мужской';
+  let title=`${t} ${gender} ${season} ${feat}, ${color}`.replace(/\s+/g,' ');
+  if(title.length>50) title=title.slice(0,50).replace(/[,\s]+$/,'');
+  $('#gTitle').textContent=title;
+  $('#gLen').innerHTML=title.length>50?'<span style="color:#f87171">'+title.length+' — превышает 50</span>':
+    title.length+' символов — '+(title.length>=30?'ок':'коротко, добавьте фичу');
+  const pair={'Жилет':'под свитер, рубашку или худи','Свитер':'под джинсы, брюки и спортивные штаны',
+    'Толстовка':'под джинсы, брюки и спортивные штаны','Бомбер':'под джинсы, чиносы и кроссовки'}[t]||'под свитер, толстовку и рубашку';
+  const desc=`${t} ${gender} ${season}, цвет ${color}.
+Универсальная вещь на холодный сезон: город, дорога, работа.
+
+Коротко о вещи:
+— ${t.toLowerCase()}: ${feat}, ровная строчка;
+— застёжка-молния, боковые карманы;
+— подходит ${pair};
+— размерная сетка: ${size||'уточняйте в чате'}.
+
+Размеры и замеры:
+Напишите рост и вес — подберу размер и пришлю точные замеры (полуобхват груди, длина по спине, длина рукава).
+
+Как купить:
+✅ Можно примерить перед покупкой — Балашиха, мкр. Железнодорожный;
+✅ Отправка в день заказа, доставка по Москве и Московской области;
+✅ 14 дней на возврат, если не подошло;
+✅ Пришлю живые фото и видео этой вещи до оплаты;
+✅ Помогу с размером по росту и весу.
+
+В наличии, не под заказ. Отвечаю в чате в течение 15 минут.${art?'\nАртикул: '+art:''}`;
+  $('#gDesc').textContent=desc;
+}
+function renderTracker(){
+  const rows=DATA.items.map(x=>{
+    const v=S.views[x.id]||'', c=S.contacts[x.id]||'';
+    const ctr=(v&&c)?(c/v*100).toFixed(1)+'%':'—';
+    return `<tr><td>${x.id}</td><td>${esc(x.title.slice(0,40))}</td>
+      <td><input style="width:80px" type="number" value="${v}" onchange="S.views['${x.id}']=+this.value||0;save();renderTracker()"></td>
+      <td><input style="width:80px" type="number" value="${c}" onchange="S.contacts['${x.id}']=+this.value||0;save();renderTracker()"></td>
+      <td class="num">${ctr}</td></tr>`;
+  }).join('');
+  $('#tracker').innerHTML=`<div class="scroll" style="max-height:420px"><table>
+    <thead><tr><th>ID</th><th>Товар</th><th>Просмотры</th><th>Контакты</th><th class="num">CTR</th></tr></thead>
+    <tbody>${rows}</tbody></table></div>`;
+  const tv=Object.values(S.views).reduce((a,b)=>a+(+b||0),0);
+  const tc=Object.values(S.contacts).reduce((a,b)=>a+(+b||0),0);
+  $('#trSum').innerHTML=`Итого: <b>${fmt(tv)}</b> просмотров, <b>${fmt(tc)}</b> контактов,
+    CTR <b>${tv?(tc/tv*100).toFixed(2):'0'}%</b>`;
+}
+function exportTracker(){
+  const head=['ID','Заголовок','Просмотры','Контакты','CTR,%'];
+  const rows=DATA.items.map(x=>{const v=+S.views[x.id]||0,c=+S.contacts[x.id]||0;
+    return [x.id,x.title,v,c,v?(c/v*100).toFixed(2):'0']});
+  const csv=[head,...rows].map(r=>r.map(c=>'"'+String(c).replace(/"/g,'""')+'"').join(';')).join('\r\n');
+  download('tracker_58.csv','\ufeff'+csv);
+}
+
+/* ============ МЕТОДИКА ============ */
+function renderMethod(){
+  const b=DATA.blocks;
+  $('#tab-method').innerHTML=`
+  <h2>Как считается балл (0–100)</h2>
+  ${table(['Блок','Вес','Что проверяется','Средний балл'],[
+    ['Заголовок',b[0].weight,'Длина 30–50 симв., тип товара, сезон, цвет, размер/фича, уникальность',b[0].avg],
+    ['Описание',b[1].weight,'Длина 600+, структура, размеры, замеры, блок доверия, уникальность',b[1].avg],
+    ['Фото',b[2].weight,'8–10 кадров на объявление, уникальность',b[2].avg],
+    ['Цена',b[3].weight,'Отклонение от медианы рынка, ценовая лестница, маржа 34%+',b[3].avg],
+    ['Заполнение',b[4].weight,'Подкатегория, формат размера, гео',b[4].avg]])}
+  <div class="grid g2" style="margin-top:16px">
+    <div class="card"><h4>Классы</h4>
+      <div class="stat-line"><span>A</span><b>85–100 — можно публиковать</b></div>
+      <div class="stat-line"><span>B</span><b>70–84 — мелкие правки</b></div>
+      <div class="stat-line"><span>C</span><b>55–69 — нужна переделка текста/цены</b></div>
+      <div class="stat-line"><span>D</span><b>&lt;55 — публиковать нельзя</b></div></div>
+    <div class="card"><h4>Источники данных</h4>
+      <ul class="clean">
+        <li>58 объявлений — avtozagluzka_58_foto.xlsx</li>
+        <li>50 конкурентов — анализ выдачи по зимним курткам (Балашиха)</li>
+        <li>Спрос — Авито «Аналитика спроса» + Яндекс Wordstat, 30 дней</li>
+        <li>Города МО — 7 городов, октябрь 2026</li>
+        <li>Экономика — закупка и ссылки поставщика по каждому товару</li>
+      </ul></div>
+  </div>
+  <h2>Ограничения</h2>
+  <div class="note warn">
+   • Цифры просмотров/контактов по нашим объявлениям появятся только после публикации — сейчас в трекере пусто.<br>
+   • Спрос по городам снят в октябре 2026, сезонность зимних курток сдвигает цифры на 10–20%.<br>
+   • Данные по метро в исходной таблице помечены как недостоверные — в аудит не включены.<br>
+   • Прогноз контактов — модель по конверсии рынка 2,31%, а не гарантия результата.<br>
+   • Замеры и состав по каждой модели нужно внести вручную: в исходных данных их нет.
+  </div>
+  <h2>Как обновлять</h2>
+  <div class="card">
+    <div class="kv">
+      <div>Пересобрать аудит</div><div class="mono">python 04_скрипты/audit.py</div>
+      <div>Данные аудита</div><div class="mono">02_аудит/audit.json · audit.xlsx · audit.md</div>
+      <div>Данные дашборда</div><div class="mono">03_дашборд/data.js</div>
+      <div>Расписание</div><div class="mono">каждые 2 дня, 09:00</div>
+      <div>Исходники</div><div class="mono">01_данные/*.json</div>
+    </div>
+    <div class="hint" style="margin-top:10px">После правок в 01_данные достаточно запустить скрипт и обновить страницу — цифры и рекомендации пересчитаются.</div>
+  </div>`;
+}
+
+/* ============ старт ============ */
+renderOverview(); renderItems(); renderComp(); renderDemand(); renderPhoto();
+renderPrice(); renderPromo(); renderPlan(); renderReviews(); renderTools(); renderMethod();
+</script>
+</body>
+</html>
