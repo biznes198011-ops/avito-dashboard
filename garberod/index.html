@@ -259,6 +259,7 @@ function renderOverview(){
   const avgM=marg.length?(marg.reduce((a,x)=>a+x.margin,0)/marg.length).toFixed(1):'—';
   const lowM=(D.items||[]).filter(x=>x.margin!=null&&x.margin<45).length;
   const over=(D.dup_groups||[]).slice(0,1).map(d=>d.count)[0]||0;
+  const _n=document.querySelector('#navItems'); if(_n) _n.textContent=fmt(s.total||0)+' объявлений';
   $('#pillData') && ($('#pillData').textContent='данные: '+(s.generated||'—'));
   $('#pillScore') && ($('#pillScore').textContent='средний балл: '+(s.avg_score!=null?s.avg_score:'—'));
   $('#tab-overview').innerHTML = `
