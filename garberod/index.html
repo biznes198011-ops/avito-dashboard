@@ -126,6 +126,8 @@ ul.clean{margin:6px 0;padding-left:18px}ul.clean li{margin:3px 0;font-size:13px}
   </div>
   <nav class="nav" id="nav">
     <button data-tab="overview" class="on"><span class="ic">◧</span>Обзор</button>
+    <button data-tab="windows"><span class="ic">▣</span>Окна</button>
+    <button data-tab="materials"><span class="ic">▦</span>Стройматериалы</button>
     <button data-tab="items"><span class="ic">▤</span><span id="navItems">Объявления</span></button>
     <button data-tab="comp"><span class="ic">◎</span>Конкуренты</button>
     <button data-tab="demand"><span class="ic">↗</span>Спрос и гео</button>
@@ -166,6 +168,8 @@ ul.clean{margin:6px 0;padding-left:18px}ul.clean li{margin:3px 0;font-size:13px}
   <section id="tab-plan" class="hide"></section>
   <section id="tab-reviews" class="hide"></section>
   <section id="tab-tools" class="hide"></section>
+  <section id="tab-windows" class="hide"></section>
+  <section id="tab-materials" class="hide"></section>
   <section id="tab-method" class="hide"></section>
 </main>
 </div>
@@ -200,6 +204,8 @@ const titles = {
  promo:['Продвижение','Бюджет, правила, план на неделю'],
  plan:['План 14 дней','Что делать по дням и что это даёт'],
  reviews:['Отзывы','Трекер отзывов и работа с репутацией'],
+ windows:['Окна','Аккаунт Gevorg: 11 объявлений, статусы, цены, задачи'],
+ materials:['Стройматериалы','Планирование нового магазина: категории, план, шаги'],
  tools:['Инструменты','Генератор заголовков и описаний, калькуляторы, трекер'],
  method:['Методика','Как считается балл и откуда цифры']
 };
@@ -284,6 +290,7 @@ function renderOverview(){
   <div class="note">Данные берутся напрямую из API Авито скриптом <b>dashboard_live.py</b> — без расхода токенов на ИИ.
   Маржа считается по закупке из фида поставщика. Фото по каждому объявлению API списком не отдаёт — этот блок заполняется отдельным проходом.</div>`;
 }
+let fQuery='',fGrade='all',fPhoto='all',fSort='score';
 function renderItems(){
   const el=$('#tab-items');
   el.innerHTML=`
@@ -395,8 +402,8 @@ function toast(msg){
 }
 function exportCsv(){
   const head=['ID','Заголовок','Цена','Цена рек.','Фото','Балл','Класс','Новый заголовок','Проблемы','Действия'];
-  const rows=DATA.items.map(x=>[x.id,x.title,x.price,x.rec_price,x.photos,x.total,x.grade,
-    x.rec_title,x.issues.join(' | '),x.actions.join(' | ')]);
+  const rows=DATA.items.map(x=>[x.id,x.title,x.price,x.rec_price||'',x.photos,x.total,x.grade,
+    x.rec_title||'',(x.issues||[]).join(' | '),(x.actions||[]).join(' | ')]);
   const csv=[head,...rows].map(r=>r.map(c=>'"'+String(c).replace(/"/g,'""')+'"').join(';')).join('\r\n');
   download('audit_58.csv','\ufeff'+csv);
 }
@@ -886,9 +893,60 @@ function renderMethod(){
   </div>`;
 }
 
+/* ============ ОКНА ============ */
+function renderWindows(){
+  const w=DATA.windows||{}, items=w.items||[];
+  const rows=items.map(i=>[esc(i.title||''),money(i.price||0),esc(i.city||''),
+    `<span class="tag ${i.status==='active'?'g':'r'}">${i.status==='active'?'активно':esc(i.status||'')}</span>`,
+    i.url?`<a href="${i.url}" target="_blank" rel="noopener">открыть</a>`:'']);
+  const tasks=(w.tasks||[]).map(t=>[esc(t.name),
+    `<span class="tag ${t.state==='blocked'?'r':t.state==='wait'?'y':'g'}">${t.state==='blocked'?'блок':t.state==='wait'?'ждёт':'ок'}</span>`,
+    esc(t.note||'')]);
+  $('#tab-windows').innerHTML=`
+  <div class="grid g4">
+    ${kpi('Всего объявлений', fmt(w.total||0), 'аккаунт Gevorg, окна')}
+    ${kpi('Активных', fmt(w.active||0), 'показываются в выдаче','g')}
+    ${kpi('Средняя цена', money(w.price_avg||0), 'от '+money(w.price_min||0)+' до '+money(w.price_max||0))}
+    ${kpi('Задач в работе', fmt((w.tasks||[]).length), w.generated||'')}
+  </div>
+  <h2>Объявления</h2>
+  ${table(['Заголовок','Цена','Город','Статус','Ссылка'],rows)}
+  <h2>Что нужно сделать</h2>
+  ${table(['Задача','Состояние','Детали'],tasks)}`;
+}
+
+/* ============ СТРОЙМАТЕРИАЛЫ ============ */
+function renderMaterials(){
+  const m=DATA.materials||{}, cats=m.categories||[];
+  const rows=cats.map(c=>[esc(c.name),fmt(c.ads||0),fmt(c.plan||0),
+    rowbar('',c.ads||0,Math.max(1,...cats.map(x=>x.plan||1)))]);
+  const steps=(m.steps||[]).map((t,i)=>[String(i+1),esc(t)]);
+  $('#tab-materials').innerHTML=`
+  <div class="note warn">Магазин ещё не создан: <b>${esc(m.store_name||'название не выбрано')}</b>.
+   Данных из API нет — блок показывает план запуска.</div>
+  <div class="grid g4">
+    ${kpi('Категорий в плане', fmt(cats.length), 'профиль, подоконники, пена, крепёж')}
+    ${kpi('Объявлений сейчас', fmt(0), 'аккаунт не заведён','r')}
+    ${kpi('План на старт', fmt(cats.reduce((a,c)=>a+(c.plan||0),0)), 'карточек в первой волне')}
+    ${kpi('Обновлено', m.generated||'—', 'пересборка скриптом')}
+  </div>
+  <h2>Категории и план</h2>
+  ${table(['Категория','Сейчас','План','Заполнение'],rows)}
+  <h2>Шаги запуска</h2>
+  ${table(['#','Шаг'],steps)}`;
+}
+
 /* ============ старт ============ */
-renderOverview(); renderItems(); renderComp(); renderDemand(); renderPhoto();
-renderPrice(); renderPromo(); renderPlan(); renderReviews(); renderTools(); renderMethod();
+[['overview',renderOverview],['items',renderItems],['comp',renderComp],['demand',renderDemand],
+ ['photo',renderPhoto],['price',renderPrice],['promo',renderPromo],['plan',renderPlan],
+ ['reviews',renderReviews],['tools',renderTools],['method',renderMethod],
+ ['windows',renderWindows],['materials',renderMaterials]].forEach(([name,fn])=>{
+   try{ fn(); }catch(e){
+     const el=document.getElementById('tab-'+name);
+     if(el) el.innerHTML='<div class="note warn">Блок временно недоступен: '+esc(e.message)+'</div>';
+     console.error('tab '+name+':',e);
+   }
+ });
 </script>
 </body>
 </html>
