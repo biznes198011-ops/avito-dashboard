@@ -126,7 +126,7 @@ ul.clean{margin:6px 0;padding-left:18px}ul.clean li{margin:3px 0;font-size:13px}
   </div>
   <nav class="nav" id="nav">
     <button data-tab="overview" class="on"><span class="ic">◧</span>Обзор</button>
-    <button data-tab="items"><span class="ic">▤</span>58 объявлений</button>
+    <button data-tab="items"><span class="ic">▤</span><span id="navItems">Объявления</span></button>
     <button data-tab="comp"><span class="ic">◎</span>Конкуренты</button>
     <button data-tab="demand"><span class="ic">↗</span>Спрос и гео</button>
     <button data-tab="photo"><span class="ic">▣</span>Фото-тест</button>
@@ -247,84 +247,42 @@ function table(head,rows,cls=''){
 
 /* ============ ОБЗОР ============ */
 function renderOverview(){
-  const s=DATA.summary, m=DATA.market;
-  const grades=[{n:'A 85+',v:s.grades.A,c:'#4ade80'},{n:'B 70–84',v:s.grades.B,c:'#63a9ff'},
-                {n:'C 55–69',v:s.grades.C,c:'#f0c05a'},{n:'D <55',v:s.grades.D,c:'#f87171'}];
-  const blocks=DATA.blocks.map(b=>`<div class="rowbar"><div class="lb">${esc(b.name)}</div>
-    <div class="tr"><i style="width:${b.pct}%;background:${b.pct>70?'#4ade80':b.pct>50?'#f0c05a':'#f87171'}"></i></div>
-    <div class="vl">${b.avg}/${b.weight}</div></div>`).join('');
-  const cityMax=Math.max(...DATA.cities.map(c=>+c['Уровень спроса']||0));
-  const cities=DATA.cities.filter(c=>c['Объявлений']).sort((a,b)=>b['Уровень спроса']-a['Уровень спроса'])
-    .map(c=>rowbar(c['Город']+' · '+fmt(c['Объявлений'])+' объявл.',+c['Уровень спроса'],cityMax)).join('');
-  const risks=DATA.risks.map(r=>`<tr><td><span class="tag ${r.level==='Критический'?'r':r.level==='Высокий'?'y':'b'}">${r.level}</span></td>
-    <td><b>${esc(r.risk)}</b><div class="hint">${esc(r.fact)}</div></td><td>${esc(r.fix)}</td></tr>`).join('');
-
+  const s=DATA.summary||{}, D=DATA;
+  const g=s.grades||{};
+  const grades=[{n:'A',v:g.A||0,c:'#4ade80'},{n:'B',v:g.B||0,c:'#63a9ff'},
+                {n:'C',v:g.C||0,c:'#f0c05a'},{n:'D',v:g.D||0,c:'#f87171'}];
+  const cities=(D.cities||[]).slice().sort((a,b)=>(b.ads||0)-(a.ads||0));
+  const maxAds=Math.max(1,...cities.map(c=>c.ads||0));
+  const cityRows=cities.map(c=>rowbar(c.city+' · '+fmt(c.ads)+' объявл.',c.ads||0,maxAds)).join('');
+  const dups=(D.dup_groups||[]).slice(0,12).map(d=>[esc(d.title),'<b>'+d.count+'</b>',esc(d.city),'+'+(d.extra||0)]);
+  const marg=(D.items||[]).filter(x=>x.margin!=null);
+  const avgM=marg.length?(marg.reduce((a,x)=>a+x.margin,0)/marg.length).toFixed(1):'—';
+  const lowM=(D.items||[]).filter(x=>x.margin!=null&&x.margin<45).length;
+  const over=(D.dup_groups||[]).slice(0,1).map(d=>d.count)[0]||0;
+  $('#pillData') && ($('#pillData').textContent='данные: '+(s.generated||'—'));
+  $('#pillScore') && ($('#pillScore').textContent='средний балл: '+(s.avg_score!=null?s.avg_score:'—'));
   $('#tab-overview').innerHTML = `
   <div class="grid g4">
-    ${kpi('Средний балл каталога', s.avg_score+'<small>/100</small>', 'готовы к публикации: '+s.ready+' из 58')}
-    ${kpi('Без фото', s.no_photo+'<small>из 58</small>', Math.round(s.no_photo/58*100)+'% каталога не видно в галерее', 'r')}
-    ${kpi('Одна цена', s.one_price_share+'<small>%</small>', s.one_price+' ₽ у большинства объявлений', 'r')}
-    ${kpi('Дублей в текстах', s.desc_dupe+'<small>из 58</small>', 'склейка карточек Авито', 'r')}
+    ${kpi('Объявлений на аккаунте', fmt(s.total||0), (s.cities||0)+' городов')}
+    ${kpi('Лишних дублей', fmt(s.dup_extra||0), 'в '+(s.dup_groups||0)+' группах', 'r')}
+    ${kpi('Маржа по фиду', avgM+'<small>%</small>', 'известна у '+marg.length+' из '+fmt(s.total||0), lowM?'r':'')}
+    ${kpi('Максимум копий', over+'<small>шт</small>', 'одного товара в одном городе', 'r')}
   </div>
 
-  <h2>Готовность каталога</h2>
+  <h2>Классы объявлений</h2>
   <div class="grid g2">
-    <div class="card"><h4>Классы объявлений</h4>${donut(grades,['58','объявлений'])}</div>
-    <div class="card"><h4>Блоки — % от максимума</h4>${blocks}
-      <div class="hint" style="margin-top:8px">Заголовки 17/25 · Описания 10/25 · Фото 13/20 · Цены 3/15 · Заполнение 12/15</div>
-    </div>
+    <div class="card"><h4>Оценка карточек</h4>${donut(grades,[fmt(s.total||0),'объявлений'])}</div>
+    <div class="card"><h4>Дубли по городам</h4>${cityRows||'<div class="hint">нет данных</div>'}</div>
   </div>
 
-  <h2>Что это даёт в деньгах</h2>
-  <div class="grid g4">
-    ${kpi('Просмотры сейчас', fmt(s.baseline_views), 'при средней выдаче 72 просмотра на объявление')}
-    ${kpi('Цель после правок', fmt(s.target_views), '×3 к показу — реальный ориентир, не обещание')}
-    ${kpi('Контакты', s.baseline_contacts+' → <b style="color:#4ade80">'+s.target_contacts+'</b>', 'конверсия рынка '+m.cr_market+'%')}
-    ${kpi('Прибыль', money(s.profit_median)+'<small>/шт</small>', '10 продаж ≈ '+money(s.profit_10sales))}
-  </div>
-  <div class="note" style="margin-top:12px">Модель: рынок Балашихи — 10 579 объявлений, 756 445 просмотров, 17 506 контактов за месяц
-   → <b>2,31% конверсия просмотр→контакт</b> и 72 просмотра на объявление. Цель ×3 — за счёт фото, заголовков, ценовой лестницы и гео.
-   Это расчёт, а не гарантия: первые реальные цифры появятся через 7 дней после публикации.</div>
+  <h2>Топ дублей (каннибализация выдачи)</h2>
+  <div class="note warn">${fmt(s.dup_extra||0)} лишних копий в ${s.dup_groups||0} группах — они конкурируют друг с другом и тратят лимит размещения.</div>
+  <div style="margin-top:10px">${table(['Товар','Копий','Город','Лишних'],dups)}</div>
 
-  <h2>Риски и что делать</h2>
-  ${table(['Уровень','Риск','Решение'],[DATA.risks.map(r=>[`<span class="tag ${r.level==='Критический'?'r':r.level==='Высокий'?'y':'b'}">${r.level}</span>`,
-     `<b>${esc(r.risk)}</b><div class="hint">${esc(r.fact)}</div>`,esc(r.fix)])].flat())}
-
-  <h2>Кластеры дублей (каннибализация)</h2>
-  <div class="note warn">${s.cluster_items} объявлений входят в ${s.clusters.length} кластеров почти одинаковых товаров.
-   Если объединить их в одну карточку с выбором размера — освобождается <b>${s.cluster_savings}</b> слотов под новые модели.</div>
-  <div style="margin-top:10px">${table(['Тип | цвет | сезон | фичи | размер','Карточек','ID'],
-    s.clusters.map(c=>[esc(c.key),'<b>'+c.count+'</b>',c.ids.join(', ')]))}</div>
-
-  <h2>Гео: где спрос выше</h2>
-  <div class="grid g2">
-    <div class="card"><h4>Уровень спроса (контакты ÷ объявления)</h4>${cities}
-      <div class="hint" style="margin-top:8px">Королёв — 3,12 против 1,33 в Балашихе: в 2,3 раза больше контактов на объявление.</div></div>
-    <div class="card"><h4>Сводка рынка</h4>
-      <div class="stat-line"><span>Объявлений в категории (МО)</span><b>${fmt(m.ads_total)}</b></div>
-      <div class="stat-line"><span>Контактов за месяц</span><b>${fmt(m.contacts_month)}</b></div>
-      <div class="stat-line"><span>Просмотров за месяц</span><b>${fmt(m.views_month)}</b></div>
-      <div class="stat-line"><span>Медиана цены конкурентов</span><b>${money(m.median_price)}</b></div>
-      <div class="stat-line"><span>Конкуренты с платным продвижением</span><b>${m.promoted_share}%</b></div>
-      <div class="stat-line"><span>Конкуренты с брендом в заголовке</span><b>${m.brand_share}%</b></div>
-    </div>
-  </div>
-
-  <h2>15 объявлений, с которых начинать</h2>
-  <div class="hint">Сортировка по баллу: сверху — самые слабые.</div>
-  ${table(['ID','Заголовок','Балл','Класс','Главная проблема'],
-    DATA.items.slice().sort((a,b)=>a.total-b.total).slice(0,15).map(x=>[
-      `<a href="#" onclick="openItem('${x.id}');return false">${x.id}</a>`,
-      esc(x.title), '<b>'+x.total+'</b>', `<span class="badge b${x.grade}">${x.grade}</span>`,
-      '<span class="hint">'+esc(x.issues[0]||'—')+'</span>']))}
-  `;
-  $('#pillData').textContent='данные: '+DATA.summary.generated;
-  $('#pillScore').textContent='средний балл: '+DATA.summary.avg_score;
-  $('#genDate').textContent=DATA.summary.generated;
+  <h2>Как читать</h2>
+  <div class="note">Данные берутся напрямую из API Авито скриптом <b>dashboard_live.py</b> — без расхода токенов на ИИ.
+  Маржа считается по закупке из фида поставщика. Фото по каждому объявлению API списком не отдаёт — этот блок заполняется отдельным проходом.</div>`;
 }
-
-/* ============ 58 ОБЪЯВЛЕНИЙ ============ */
-let fGrade='all', fPhoto='all', fSort='score', fQuery='';
 function renderItems(){
   const el=$('#tab-items');
   el.innerHTML=`
