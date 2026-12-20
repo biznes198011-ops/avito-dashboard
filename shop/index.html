@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>YOUR STYLE — мужской гардероб: куртки, костюмы, футболки</title>
+<meta name="description" content="Мужская одежда с фабрики: куртки, пуховики, костюмы, зип-кофты, футболки. Размеры 46-54. Доставка Авито, оплата при получении, примерка.">
+<meta property="og:title" content="YOUR STYLE — мужской гардероб">
+<meta property="og:description" content="Куртки, костюмы, футболки. Размеры 46-54. Примерка при получении.">
+<meta property="og:image" content="https://biznes198011-ops.github.io/avito-dashboard/shop/photos/13466/01.jpg">
+<style>
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.5 -apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:#0f172a;background:#f6f7fb}
+a{color:inherit}
+header.hero{background:radial-gradient(1200px 500px at 20% -10%,#1e3a8a,#0b1220 70%);color:#fff;padding:54px 20px 40px}
+.hero-in{max-width:1120px;margin:0 auto;display:flex;gap:28px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.hero h1{margin:0 0 10px;font-size:clamp(26px,4vw,40px);line-height:1.15}
+.hero p{margin:0;opacity:.85;max-width:560px}
+.badge{display:inline-block;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);padding:6px 12px;border-radius:999px;font-size:13px;margin-bottom:14px}
+.hero-btns{display:flex;gap:10px;margin-top:18px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 20px;border-radius:12px;text-decoration:none;font-weight:600;font-size:15px;border:0;cursor:pointer}
+.btn-tg{background:#2aabee;color:#fff}.btn-av{background:#00aaff;color:#fff}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border:1px solid rgba(255,255,255,.25)}
+.wrap{max-width:1120px;margin:0 auto;padding:26px 16px 60px}
+.benefits{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin:-30px 0 26px}
+.benefits div{background:#fff;border:1px solid #e6eaf2;border-radius:14px;padding:14px 16px;font-size:14px;box-shadow:0 6px 20px rgba(15,23,42,.05)}
+.benefits b{display:block;font-size:15px;margin-bottom:2px}
+.chips{display:flex;gap:8px;overflow:auto;padding:4px 0 14px}
+.chip{white-space:nowrap;border:1px solid #d7dded;background:#fff;color:#334155;border-radius:999px;padding:8px 14px;font-size:14px;cursor:pointer}
+.chip.on{background:#0b1220;color:#fff;border-color:#0b1220}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(215px,1fr));gap:16px}
+.card{background:#fff;border:1px solid #e6eaf2;border-radius:16px;overflow:hidden;display:flex;flex-direction:column;transition:.15s;cursor:pointer}
+.card:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(15,23,42,.10)}
+.card .ph{aspect-ratio:4/3;background:#eef1f7;position:relative;overflow:hidden}
+.card .ph img{width:100%;height:100%;object-fit:cover;display:block}
+.tag{position:absolute;left:8px;top:8px;background:#f59e0b;color:#111;font-size:11px;font-weight:700;padding:3px 8px;border-radius:999px;text-transform:uppercase;letter-spacing:.3px}
+.card .body{padding:10px 12px 14px;display:flex;flex-direction:column;gap:6px;flex:1}
+.card h3{margin:0;font-size:14px;font-weight:600;line-height:1.3;min-height:36px}
+.price{font-weight:800;font-size:18px;color:#0b1220}
+.meta{font-size:12px;color:#64748b}
+.card .buy{margin-top:auto;display:flex;gap:6px}
+.card .buy a{flex:1;text-align:center;padding:9px 6px;border-radius:10px;font-size:13px;font-weight:600;text-decoration:none}
+.mini-tg{background:#2aabee;color:#fff}.mini-av{background:#00aaff;color:#fff}
+footer{background:#0b1220;color:#94a3b8;padding:30px 20px;text-align:center;font-size:14px}
+footer a{color:#e2e8f0}
+.modal{position:fixed;inset:0;background:rgba(8,12,20,.72);display:none;align-items:center;justify-content:center;padding:16px;z-index:50}
+.modal.on{display:flex}
+.modal .box{background:#fff;border-radius:18px;max-width:860px;width:100%;max-height:92vh;overflow:auto;display:grid;grid-template-columns:1.1fr 1fr}
+@media(max-width:760px){.modal .box{grid-template-columns:1fr}}
+.modal .gal{background:#f1f4f9}
+.modal .gal img{width:100%;display:block}
+.modal .info{padding:20px}
+.modal h2{margin:0 0 8px;font-size:20px}
+.modal .big{font-size:26px;font-weight:800;margin:6px 0 10px}
+.modal .actions{display:flex;flex-direction:column;gap:8px;margin-top:14px}
+.modal .actions a{text-align:center;padding:13px;border-radius:12px;text-decoration:none;font-weight:700}
+.modal .note{font-size:12px;color:#64748b;margin-top:10px}
+.close{position:absolute;right:18px;top:14px;background:#fff;border:0;border-radius:50%;width:38px;height:38px;font-size:20px;cursor:pointer}
+.thumbs{display:flex;gap:6px;padding:8px;overflow:auto;background:#f1f4f9}
+.thumbs img{width:56px;height:42px;object-fit:cover;border-radius:6px;cursor:pointer;opacity:.7}
+.thumbs img.on{opacity:1;outline:2px solid #2aabee}
+</style></head><body>
+<header class="hero"><div class="hero-in">
+ <div>
+  <div class="badge">Фабрика напрямую · без посредников</div>
+  <h1>Мужской гардероб YOUR STYLE</h1>
+  <p>Куртки и пуховики, костюмы, зип-кофты, футболки. Размеры 46–54. Примерка при получении, доставка по Москве и области, самовывоз — Балашиха.</p>
+  <div class="hero-btns">
+    <a class="btn btn-tg" href="https://t.me/yourstyle_shop_bot">🛒 Купить в Telegram</a>
+    <a class="btn btn-ghost" href="https://t.me/yourstyle_shop_msk">📣 Наш канал</a>
+  </div>
+ </div>
+ <div style="min-width:200px;text-align:center">
+   <img src="https://biznes198011-ops.github.io/avito-dashboard/shop/logo.png" alt="YOUR STYLE" style="width:150px;height:150px;border-radius:50%;background:#fff;padding:10px;object-fit:contain">
+ </div>
+</div></header>
+<div class="wrap">
+ <div class="benefits">
+  <div><b>Новое с биркой</b>не секонд-хенд, проверяем каждую вещь</div>
+  <div><b>Размеры 46–54</b>подскажем по фигуре, примерка при получении</div>
+  <div><b>Оплата при получении</b>померил — решил</div>
+  <div><b>Опт для магазинов</b>от 10 штук, цены фабрики</div>
+ </div>
+ <div class="chips" id="chips"></div>
+ <div class="grid" id="grid"></div>
+</div>
+<footer>
+ <div>YOUR STYLE · мужской гардероб · Балашиха, мкр. Железнодорожный</div>
+ <div style="margin-top:8px"><a href="https://t.me/yourstyle_shop_bot">Telegram-магазин</a> · <a href="https://t.me/yourstyle_shop_msk">Канал</a> · Авито Доставка</div>
+</footer>
+<div class="modal" id="modal"><div class="box" style="position:relative">
+ <button class="close" onclick="closeM()">×</button>
+ <div><div class="gal"><img id="mImg"></div><div class="thumbs" id="mThumbs"></div></div>
+ <div class="info"><h2 id="mTitle"></h2><div class="big" id="mPrice"></div>
+  <div class="meta" id="mMeta"></div>
+  <div class="actions">
+   <a class="btn-tg" id="mTg" href="#">🛒 Купить в Telegram</a>
+   <a class="btn-av" id="mAv" href="#" style="display:none">🛒 Купить на Авито</a>
+  </div>
+  <div class="note">Напишите в Telegram — подскажем размер, ответим на вопросы, оформим доставку. На Авито оплата при получении и Авито Доставка.</div>
+ </div>
+</div></div>
+<script src="data.js"></script>
+<script>
+const items = window.SHOP.items;
+const chips = ['Все', ...Array.from(new Set(items.map(i=>i.cat)))];
+let cur = 'Все';
+const grid = document.getElementById('grid');
+const chipsEl = document.getElementById('chips');
+chips.forEach(c=>{const b=document.createElement('button');b.className='chip'+(c==='Все'?' on':'');b.textContent=c;
+ b.onclick=()=>{cur=c;[...chipsEl.children].forEach(x=>x.classList.remove('on'));b.classList.add('on');render();};chipsEl.appendChild(b);});
+function render(){
+ const list = items.filter(i=>cur==='Все'||i.cat===cur);
+ grid.innerHTML = list.map(i=>{
+  const img = i.photos && i.photos.length ? ('https://biznes198011-ops.github.io/avito-dashboard/'+i.photos[0]) : '';
+  const tg = 'https://t.me/yourstyle_shop_bot?start=item_'+i.id;
+  return `<div class="card" onclick="openM('${i.id}')">
+   <div class="ph">${i.tag?`<span class="tag">${i.tag}</span>`:''}<img loading="lazy" src="${img}" alt=""></div>
+   <div class="body"><h3>${i.title}</h3><div class="price">${i.price?i.price.toLocaleString('ru-RU')+' ₽':'цена по запросу'}</div>
+   <div class="meta">${i.cat} · размеры ${i.sizes||'46-54'}</div>
+   <div class="buy"><a class="mini-tg" href="${tg}" onclick="event.stopPropagation()">Telegram</a>
+   ${i.avito?`<a class="mini-av" href="${i.avito}" onclick="event.stopPropagation()" target="_blank" rel="noopener">Авито</a>`:''}</div>
+   </div></div>`;}).join('');
+}
+function openM(id){
+ const i = items.find(x=>x.id===id); if(!i) return;
+ document.getElementById('mTitle').textContent=i.title;
+ document.getElementById('mPrice').textContent=i.price?i.price.toLocaleString('ru-RU')+' ₽':'цена по запросу';
+ document.getElementById('mMeta').textContent=i.cat+' · размеры '+(i.sizes||'46-54')+(i.color?' · '+i.color:'');
+ const base='https://biznes198011-ops.github.io/avito-dashboard/';
+ const ph=i.photos||[];
+ document.getElementById('mImg').src = ph.length? base+ph[0] : '';
+ document.getElementById('mThumbs').innerHTML = ph.map((p,k)=>`<img class="${k?'':'on'}" src="${base+p}" onclick="document.getElementById('mImg').src='${base+p}';[...this.parentNode.children].forEach(t=>t.classList.remove('on'));this.classList.add('on')">`).join('');
+ document.getElementById('mTg').href='https://t.me/yourstyle_shop_bot?start=item_'+i.id;
+ const av=document.getElementById('mAv');
+ if(i.avito){av.href=i.avito;av.style.display='block';}else{av.style.display='none';}
+ document.getElementById('modal').classList.add('on');
+ history.replaceState(null,'','?item='+i.id);
+}
+function closeM(){document.getElementById('modal').classList.remove('on');history.replaceState(null,'',location.pathname);}
+document.getElementById('modal').addEventListener('click',e=>{if(e.target.id==='modal')closeM();});
+render();
+const q=new URLSearchParams(location.search).get('item'); if(q) openM(q);
+</script></body></html>
